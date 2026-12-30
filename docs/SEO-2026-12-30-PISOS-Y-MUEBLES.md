@@ -62,16 +62,18 @@ Las dos fichas que las nombraban (`sunset-reef-console-table` y `arenal-lava-des
 
 ## Piezas reales del taller
 
-Dos mesas que Mauricio mandó por WhatsApp entre octubre y noviembre de 2026, cargadas el 2026-12-30 con `scripts/catalog/load-piezas-taller.mjs` (datos en `piezas-taller.json`, medios en `products/taller/<slug>/v1/`):
+Dos piezas que Mauricio mandó por WhatsApp entre octubre y noviembre de 2026, cargadas el 2026-12-30 con `scripts/catalog/load-piezas-taller.mjs` (datos en `piezas-taller.json`, medios en `products/taller/<slug>/v1/`):
 
 | Pieza | Ficha | Qué muestra |
 |---|---|---|
-| Mesa Cascada | `/product/waterfall-cove-slab-table` (id 32) | Un solo tablón con cascada y poza azul, cangrejo, caleta de arena y alacrán; 8 fotos y video del proceso |
+| Escritorio Cascada | `/product/waterfall-cove-slab-table` (id 32) | 130 × 60 cm; un solo tablón con cascada y poza azul, cangrejo, caleta de arena y alacrán; 8 fotos y video del proceso |
 | Mesa Playa | `/product/beach-shore-resin-table` (id 33) | 2 × 1 m; mar, olas de espuma, orilla de arena real con conchas y estrella de mar; 6 fotos y reel |
 
-Salen también en `/mesas-de-resina-epoxica`, en «Dos mesas que salieron de nuestro taller». Las fotos se retocaron en nitidez, luz y fondo, y cada una se comparó con su original para que la pieza no cambiara. Se descartaron los retoques que inventaban algo (un borde de madera y vetas de mármol que no existen). Los originales están en `../sobrepoxi-contenido/taller` y `../sobrepoxi-contenido/mesa-playa`.
+Salen también en `/mesas-de-resina-epoxica`, en «Dos piezas que salieron de nuestro taller». Las fotos se retocaron en nitidez, luz y fondo, y cada una se comparó con su original para que la pieza no cambiara. Se descartaron los retoques que inventaban algo (un borde de madera y vetas de mármol que no existen). Los originales están en `../sobrepoxi-contenido/taller` y `../sobrepoxi-contenido/mesa-playa`.
 
-**NO VERIFICADO:** medidas y especie de la madera de la Mesa Cascada; las fichas no las mencionan. La medida de la Mesa Playa sale de `mesa-playa/clasificacion.md` y del reel aprobado.
+Se publicó primero como «Mesa Cascada»; don Mauricio aclaró por audio el mismo día que es un escritorio de 60 × 130 y que la cascada tiene unas 2 pulgadas de profundidad. La dirección de la página se mantuvo.
+
+**NO VERIFICADO:** la especie de la madera del Escritorio Cascada; la ficha no la menciona. La medida de la Mesa Playa sale de `mesa-playa/clasificacion.md` y del reel aprobado.
 
 ## Un solo plazo de curado
 
@@ -80,7 +82,7 @@ Se camina a las 24 horas, uso completo entre 5 y 7 días, y el carro entra a los
 ## NO VERIFICADO
 
 - Si el decreto de veda tuvo cambios después de 1997.
-- Horario: los términos dicen lunes a viernes de 8 a 6 y sábados de 9 a 2; el resto del sitio, de 8 a 5 y de 8 a 12.
+- Horario del sábado: don Mauricio contestó «de ocho a seis» a la pregunta por semana y sábados, sin separar los días. El sitio dice lunes a sábado de 8 a 6 (`src/shared/contact/hours.ts`). La ficha de Google dice lunes a sábado de 7 a 6 y no se tocó.
 
 ## Publicación
 
@@ -91,7 +93,7 @@ Las direcciones inventadas con punto (`/foo.txt`, `/wp-login.php`) respondían 2
 Pedidos a Google el 2026-12-30 (Search Console, cuenta dueña de la propiedad):
 
 - Mapa del sitio reenviado: leído el mismo día, «Correcto», pasó de 138 a 143 páginas.
-- Indexación solicitada y aceptada para 11 páginas en español: industrial, residenciales, decorativos, premium, mesas, muebles, guía de porcelanato, portada, `/es/epoxy-floors`, Mesa Cascada y Mesa Playa.
+- Indexación solicitada y aceptada para 11 páginas en español: industrial, residenciales, decorativos, premium, mesas, muebles, guía de porcelanato, portada, `/es/epoxy-floors`, Escritorio Cascada y Mesa Playa.
 - El catálogo (`/es/products`) quedó fuera por el cupo diario; ya estaba indexado.
 - Antes del pedido, las cinco páginas de servicio nuevas o sin indexar y la guía figuraban como «Google no reconoce esta URL». El pedido no garantiza que Google las indexe ni en qué posición.
 
@@ -108,7 +110,7 @@ Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen
 
 ## Lo que Google no resuelve solo
 
-- Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local.
+- Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local. Link para pedirlas: https://g.page/r/CZJm2rdXwJmxEBM/review (enviado a don Mauricio el 2026-12-30).
 - Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas.
 - Un precio «desde» para mesas. Sin cifra, las búsquedas de precio se pierden contra quien sí la publica.
 - Instagram, Pinterest y Marketplace para muebles: la búsqueda de mesas de resina en Google es pequeña.

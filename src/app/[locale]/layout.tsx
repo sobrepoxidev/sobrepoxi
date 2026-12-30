@@ -13,6 +13,7 @@ import { NextIntlClientProvider } from "next-intl";
 import Script from "next/script";
 import { UMAMI_SCRIPT_SRC, UMAMI_WEBSITE_ID } from "@/shared/analytics/track";
 import WhatsAppClickTracker from "@/shared/contact/WhatsAppClickTracker";
+import { OPENING_HOURS } from "@/shared/contact/hours";
 import { Toaster } from "react-hot-toast";
 import { ErrorBoundary } from "@/shared/ui/ErrorBoundary";
 
@@ -107,10 +108,7 @@ export default async function LocaleLayout({
               },
               hasMap: "https://maps.google.com/?q=9.9760383,-84.0098602",
               priceRange: "$$-$$$",
-              openingHours: [
-                "Mo-Fr 08:00-17:00",
-                "Sa 08:00-12:00"
-              ],
+              openingHours: OPENING_HOURS,
               sameAs: [
                 "https://www.facebook.com/sobrepoxi",
                 "https://www.instagram.com/sobrepoxi",

@@ -70,14 +70,14 @@ export const tablesEs: LandingCopy = {
     ],
   },
   cases: {
-    heading: 'Dos mesas que salieron de nuestro taller',
+    heading: 'Dos piezas que salieron de nuestro taller',
     sub: 'Trabajos hechos por nosotros, con su proceso en fotos y video.',
     items: [
       {
         tag: 'Un solo tablón',
-        name: 'Mesa Cascada',
-        text: 'El hueco que traía la madera se volvió una cascada que cae en una poza azul, con un cangrejo en la orilla. En la otra punta hay una caleta de arena.',
-        photo: { src: IMG.waterfallTable, alt: 'Mesa de un solo tablón de madera maciza con cascada de espuma y poza de resina azul' },
+        name: 'Escritorio Cascada',
+        text: '130 × 60 cm. El hueco que traía la madera se volvió una cascada que cae en una poza azul, con un cangrejo en la orilla. En la otra punta hay una caleta de arena.',
+        photo: { src: IMG.waterfallDesk, alt: 'Escritorio de un solo tablón de madera maciza con cascada de espuma y poza de resina azul' },
         href: '/product/waterfall-cove-slab-table',
       },
       {

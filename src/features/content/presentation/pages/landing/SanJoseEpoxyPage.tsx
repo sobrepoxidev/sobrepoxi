@@ -7,6 +7,7 @@
  *  con geo-coordenadas. No es doorway page: contenido único sobre la zona.
  * ----------------------------------------------------------------------- */
 
+import { OPENING_HOURS_SPEC } from '@/shared/contact/hours';
 import { buildWhatsAppUrl } from '@/shared/contact/whatsapp';
 import Image from "next/image";
 import Link from "next/link";
@@ -117,20 +118,7 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
       { "@type": "City", name: "Curridabat" },
       { "@type": "City", name: "Goicoechea" },
     ],
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "08:00",
-        closes: "17:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Saturday",
-        opens: "08:00",
-        closes: "12:00",
-      },
-    ],
+    openingHoursSpecification: OPENING_HOURS_SPEC,
   };
 
   const breadcrumbSchema = generateBreadcrumbSchema([
@@ -160,7 +148,7 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
           {
             question: "¿Dónde está ubicado el taller de SobrePoxi en San José?",
             answer:
-              "Nuestro taller está en el Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Atendemos de lunes a viernes de 8am a 5pm y sábados de 8am a 12md. Podés agendar una visita para ver muestras físicas de pisos y mesas de resina.",
+              "Nuestro taller está en el Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Atendemos de lunes a sábado de 8 a. m. a 6 p. m. Podés agendar una visita para ver muestras físicas de pisos y mesas de resina.",
           },
         ]
       : [
@@ -182,7 +170,7 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
           {
             question: "Where is the SobrePoxi workshop located in San José?",
             answer:
-              "Our workshop is at Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Open Monday to Friday 8am-5pm and Saturdays 8am-12pm. You can schedule a visit to see physical samples of floors and resin tables.",
+              "Our workshop is at Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Open Monday to Saturday, 8 a.m. to 6 p.m. You can schedule a visit to see physical samples of floors and resin tables.",
           },
         ];
 

@@ -28,7 +28,6 @@ const KIND_RULES: readonly ProductKindRule[] = [
   { tags: ['repisas'], label: { es: 'Repisas de resina y madera', en: 'Resin and wood shelves' } },
   { tags: ['tablas-de-servir'], label: { es: 'Tablas de servir de resina y madera', en: 'Resin and wood serving boards' } },
   { tags: ['reloj'], label: { es: 'Reloj de pared de resina y madera', en: 'Resin and wood wall clock' } },
-  { tags: ['mesa-de-tablon'], label: { es: 'Mesa de madera maciza y resina', en: 'Solid wood slab and resin table' } },
   { tags: ['mesa-playa'], label: { es: 'Mesa de resina epóxica tipo playa', en: 'Beach-style epoxy resin table' } },
   { tags: ['coastal-series'], label: { es: 'Mesa río de resina y madera', en: 'Resin and wood river table' } },
   { tags: ['pata de mesa', 'patas', 'bases', 'base'], label: { es: 'Bases y patas de mesa en acero', en: 'Steel table bases and legs' } },
@@ -39,7 +38,6 @@ const TABLE_TAGS: readonly string[] = [
   'mesa-de-centro',
   'mesa-de-bar',
   'mesas-de-noche',
-  'mesa-de-tablon',
   'mesa-playa',
   'coastal-series',
 ]

@@ -9,30 +9,32 @@
     {
       "sku": "SP-TA-001",
       "name": "waterfall-cove-slab-table",
-      "name_es": "Mesa Cascada",
-      "name_en": "Waterfall Table",
+      "name_es": "Escritorio Cascada",
+      "name_en": "Waterfall Desk",
       "category_id": 2,
       "tags": [
         "a-pedido",
         "a-la-medida",
-        "mesa-de-tablon",
+        "escritorio",
+        "oficina",
         "madera-maciza",
         "borde-natural",
         "resina-azul",
         "hecho-en-costa-rica"
       ],
       "specifications": {
+        "Medida": "130 × 60 cm (la pieza de las fotos)",
         "Madera": "Un solo tablón macizo de borde natural",
         "Resina": "Azul profundo con espuma blanca y destellos turquesa",
-        "Detalles": "Cascada con cangrejo, piedras y corteza; caleta de arena con alacrán",
+        "Detalles": "Cascada de unos 5 cm de profundidad con cangrejo, piedras y corteza; caleta de arena con alacrán",
         "Fabricación": "A la medida"
       },
-      "description_es": "Mesa de madera maciza y resina epóxica hecha en nuestro taller con un solo tablón de borde natural. El hueco que traía la madera se volvió una cascada: la espuma blanca baja entre corteza y piedras y cae en una poza azul profundo, con un cangrejo en la orilla. En la otra punta hay una caleta de arena con una pocita turquesa y un alacrán encapsulado. Las fotos y el video muestran la pieza en el taller, desde el tablón recién cepillado hasta la resina. Cada tablón trae su propia forma, así que esta mesa no se repite: hacemos la suya con la madera, la medida y el paisaje que usted escoja. Escríbanos por WhatsApp y se la cotizamos.",
-      "description_en": "Solid wood and epoxy resin table made in our workshop from a single live edge slab. The natural hollow in the wood became a waterfall: white foam runs down between bark and stones into a deep blue pool, with a crab on its edge. At the other end there is a sand cove with a small turquoise pool and an embedded scorpion. The photos and video show the piece in the workshop, from the freshly planed slab to the resin. Every slab has its own shape, so this table cannot be repeated: we make yours with the wood, size and landscape you choose. Message us on WhatsApp for a quote.",
+      "description_es": "Escritorio de madera maciza y resina epóxica de 130 × 60 cm, hecho en nuestro taller con un solo tablón de borde natural. El hueco que traía la madera se volvió una cascada: la espuma blanca baja entre corteza y piedras y cae en una poza azul profundo, con un cangrejo en la orilla. En la otra punta hay una caleta de arena con una pocita turquesa y un alacrán encapsulado. Las fotos y el video muestran la pieza en el taller, desde el tablón recién cepillado hasta la resina. Cada tablón trae su propia forma, así que este escritorio no se repite: hacemos el suyo con la madera, la medida y el paisaje que usted escoja. Escríbanos por WhatsApp y se lo cotizamos.",
+      "description_en": "A 130 × 60 cm solid wood and epoxy resin desk made in our workshop from a single live edge slab. The natural hollow in the wood became a waterfall: white foam runs down between bark and stones into a deep blue pool, with a crab on its edge. At the other end there is a sand cove with a small turquoise pool and an embedded scorpion. The photos and video show the piece in the workshop, from the freshly planed slab to the resin. Every slab has its own shape, so this desk cannot be repeated: we make yours with the wood, size and landscape you choose. Message us on WhatsApp for a quote.",
       "media": [
         {
           "file": "01-heroe.webp",
-          "caption": "Mesa Cascada de punta a punta"
+          "caption": "Escritorio Cascada de punta a punta"
         },
         {
           "file": "02-cascada.webp",
@@ -64,7 +66,7 @@
         },
         {
           "file": "proceso.mp4",
-          "caption": "Video: del tablón a la mesa"
+          "caption": "Video: del tablón al escritorio"
         }
       ]
     },

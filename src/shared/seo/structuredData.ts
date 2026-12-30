@@ -1,3 +1,4 @@
+import { OPENING_HOURS } from '@/shared/contact/hours';
 import { SEO_CONFIG } from './seoConfig';
 
 export interface LocalBusinessSchema {
@@ -113,7 +114,7 @@ export function generateLocalBusinessSchema(
     },
     areaServed: "Costa Rica",
     priceRange: "$$-$$$",
-    openingHours: ["Mo-Fr 08:00-17:00", "Sa 08:00-12:00"],
+    openingHours: OPENING_HOURS,
     sameAs: [
       "https://www.facebook.com/sobrepoxi",
       "https://www.instagram.com/sobrepoxi",

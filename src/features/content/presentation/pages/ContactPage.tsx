@@ -8,6 +8,7 @@
  *  – SEO helpers: <title>, description & Open Graph via generateMetadata
  * ----------------------------------------------------------------------- */
 
+import { OPENING_HOURS_SPEC } from '@/shared/contact/hours';
 import { buildWhatsAppUrl } from '@/shared/contact/whatsapp';
 import { Suspense }                 from "react";
 
@@ -229,14 +230,7 @@ export default async function ContactPage({ params }: { params: ParamsPromise })
           "https://www.youtube.com/@sobrepoxi",
           "https://www.tiktok.com/@sobrepoxi3?_t=ZM-8xiKO9MHzEe&_r=1"
         ],
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "08:00",
-            "closes": "17:00"
-          }
-        ],
+        "openingHoursSpecification": OPENING_HOURS_SPEC,
         "contactPoint": [
           {
             "@type": "ContactPoint",

@@ -38,6 +38,6 @@ export const LANDING_IMAGES = {
   vanity: MADE_TO_ORDER('river-bathroom-vanity-top'),
   bench: MADE_TO_ORDER('mangrove-river-bench'),
   shelves: MADE_TO_ORDER('river-reef-floating-shelves'),
-  waterfallTable: `${WORKSHOP}/waterfall-cove-slab-table/v1/01-heroe.webp`,
+  waterfallDesk: `${WORKSHOP}/waterfall-cove-slab-table/v1/01-heroe.webp`,
   beachTable: `${WORKSHOP}/beach-shore-resin-table/v2/02-isla.webp`,
 } as const;

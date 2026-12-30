@@ -70,14 +70,14 @@ export const tablesEn: LandingCopy = {
     ],
   },
   cases: {
-    heading: 'Two tables from our workshop',
+    heading: 'Two pieces from our workshop',
     sub: 'Work we made ourselves, with the process in photos and video.',
     items: [
       {
         tag: 'A single slab',
-        name: 'Waterfall Table',
-        text: 'The natural hollow in the wood became a waterfall that drops into a blue pool, with a crab on its edge. At the other end there is a sand cove.',
-        photo: { src: IMG.waterfallTable, alt: 'Single solid wood slab table with a foam waterfall and a blue resin pool' },
+        name: 'Waterfall Desk',
+        text: '130 × 60 cm. The natural hollow in the wood became a waterfall that drops into a blue pool, with a crab on its edge. At the other end there is a sand cove.',
+        photo: { src: IMG.waterfallDesk, alt: 'Single solid wood slab desk with a foam waterfall and a blue resin pool' },
         href: '/product/waterfall-cove-slab-table',
       },
       {
