@@ -1,5 +1,7 @@
 # Plan estratégico SEO — sobrepoxi.com
 
+> **Actualización 2026-12-30:** el dueño decidió competir en todos los tipos de piso y a fondo en muebles. Quedan derogados §4.7 y las filas de muebles de §6. Estrategia vigente: [`SEO-2026-12-30-PISOS-Y-MUEBLES.md`](./SEO-2026-12-30-PISOS-Y-MUEBLES.md).
+
 **Fecha:** 2026-10-26
 **Base de datos:** Search Console, 12 meses (2025-10-25 → 2026-10-24, búsqueda web basada en texto), export en `docs/sobrepoxi.com-Performance-on-Search-2026-10-26/`. Umami (`ticacode1`) para los últimos 6 días. HTML servido en vivo como Googlebot.
 **Horizonte:** 90 días de ejecución, revisión a 30/60/90.

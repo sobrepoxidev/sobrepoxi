@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SobrePoxi
 
-## Getting Started
+Sitio de SobrePoxi (pisos epóxicos y muebles de resina y madera, Costa Rica): <https://sobrepoxi.com>.
 
-First, run the development server:
+Next.js 15 (App Router), React 19, TypeScript estricto, Tailwind 4, next-intl (`/es` y `/en`) y Supabase. Arquitectura por features; ver [`CLAUDE.md`](./CLAUDE.md).
+
+## Comandos
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm dev         # desarrollo en http://localhost:3000
+pnpm typecheck
+pnpm lint
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`pnpm typecheck` y `pnpm build` no se corren a la vez: ambos usan `.next/types`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Producción
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Servidor propio (`ssh server`), PM2 `sobrepoxi` detrás de nginx. **No está en Vercel** desde el 2026-10-19.
 
-## Learn More
+```bash
+bash scripts/deploy/vps.sh   # publica el commit actual (HEAD)
+```
 
-To learn more about Next.js, take a look at the following resources:
+Cada publicación queda en `/opt/sobrepoxi/releases/<commit>`; volver atrás es apuntar `/opt/sobrepoxi/current` a la anterior y recargar PM2.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Medición
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Visitas y clics a WhatsApp: Umami en `stats.bryamlopez.com` (`ssh ticacode1`).
+- Búsqueda: Google Search Console, propiedad `sobrepoxi.com`.
 
-## Deploy on Vercel
+## Documentación
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [`docs/SEO-2026-12-30-PISOS-Y-MUEBLES.md`](./docs/SEO-2026-12-30-PISOS-Y-MUEBLES.md): estrategia vigente y qué página responde cada búsqueda.
+- [`docs/SEO-2026-10-26-PLAN-ESTRATEGICO.md`](./docs/SEO-2026-10-26-PLAN-ESTRATEGICO.md): plan anterior; siguen vigentes las reglas de precio de pisos.
