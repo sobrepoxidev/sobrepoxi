@@ -138,7 +138,7 @@ export async function ServiceLandingPage({ landingKey, params }: { landingKey: S
       <LandingOptions options={copy.options} locale={locale} />
       <LandingTable table={copy.table} />
       <LandingPricing pricing={copy.pricing} locale={locale} quoteHref={quote('precio')} showCalculator={landing.kind === 'floor'} />
-      {copy.cases && <LandingCases cases={copy.cases} />}
+      {copy.cases && <LandingCases cases={copy.cases} locale={locale} />}
       <LandingSteps steps={copy.steps} />
       <LandingBrief brief={copy.brief} locale={locale} quoteHref={quote('datos')} />
       <LandingFaq faqs={copy.faqs} locale={locale} />

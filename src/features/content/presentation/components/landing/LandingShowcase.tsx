@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import type { LandingCopy, LandingLocale, LandingOption } from '../../../application/data/serviceLandings';
+import type { LandingCase, LandingCopy, LandingLocale, LandingOption } from '../../../application/data/serviceLandings';
 
 export function SectionHeading({ title, sub }: { title: string; sub?: string }) {
   return (
@@ -81,19 +81,55 @@ export function LandingOptions({ options, locale }: Pick<LandingCopy, 'options'>
   );
 }
 
-export function LandingCases({ cases }: { cases: NonNullable<LandingCopy['cases']> }) {
+function PhotoCase({ item, locale }: { item: LandingCase; locale: LandingLocale }) {
+  if (!item.photo) return null;
+  const body = (
+    <>
+      <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
+        <Image
+          src={item.photo.src}
+          alt={item.photo.alt}
+          fill
+          sizes="(max-width: 768px) 100vw, 560px"
+          className="object-cover object-bottom transition-transform duration-500 group-hover:scale-[1.02]"
+        />
+      </div>
+      <p className="mt-4 text-sm font-semibold text-amber-300">{item.tag}</p>
+      <h3 className="mt-0.5 flex items-center gap-2 text-xl font-semibold text-white">
+        {item.name}
+        {item.href && (
+          <ArrowRight aria-hidden className="h-4 w-4 shrink-0 text-amber-300 transition-transform group-hover:translate-x-0.5" />
+        )}
+      </h3>
+      <p className="mt-1.5 leading-relaxed text-white/70">{item.text}</p>
+    </>
+  );
+  return item.href ? (
+    <Link href={`/${locale}${item.href}`} className="group block">
+      {body}
+    </Link>
+  ) : (
+    <article>{body}</article>
+  );
+}
+
+export function LandingCases({ cases, locale }: { cases: NonNullable<LandingCopy['cases']>; locale: LandingLocale }) {
   return (
     <section className="py-14 md:py-20">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading title={cases.heading} sub={cases.sub} />
         <div className="grid gap-8 md:grid-cols-2">
-          {cases.items.map((item) => (
-            <article key={item.name} className="border-t border-amber-300/40 pt-5">
-              <p className="text-4xl font-extrabold tracking-tight text-amber-300">{item.tag}</p>
-              <h3 className="mt-1 text-lg font-semibold text-white">{item.name}</h3>
-              <p className="mt-1.5 leading-relaxed text-white/70">{item.text}</p>
-            </article>
-          ))}
+          {cases.items.map((item) =>
+            item.photo ? (
+              <PhotoCase key={item.name} item={item} locale={locale} />
+            ) : (
+              <article key={item.name} className="border-t border-amber-300/40 pt-5">
+                <p className="text-4xl font-extrabold tracking-tight text-amber-300">{item.tag}</p>
+                <h3 className="mt-1 text-lg font-semibold text-white">{item.name}</h3>
+                <p className="mt-1.5 leading-relaxed text-white/70">{item.text}</p>
+              </article>
+            ),
+          )}
         </div>
       </div>
     </section>

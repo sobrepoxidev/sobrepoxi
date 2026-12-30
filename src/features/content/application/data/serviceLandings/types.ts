@@ -25,6 +25,10 @@ export interface LandingCase {
   tag: string;
   name: string;
   text: string;
+  /** Photo of the finished job. Only real work by the workshop goes here. */
+  photo?: { src: string; alt: string };
+  /** Internal route without locale. */
+  href?: string;
 }
 
 export interface LandingCopy {

@@ -69,6 +69,26 @@ export const tablesEn: LandingCopy = {
       ['Effects and embedded objects', 'One even color takes less work than several layers, sea foam or shells.'],
     ],
   },
+  cases: {
+    heading: 'Two tables from our workshop',
+    sub: 'Work we made ourselves, with the process in photos and video.',
+    items: [
+      {
+        tag: 'A single slab',
+        name: 'Waterfall Table',
+        text: 'The natural hollow in the wood became a waterfall that drops into a blue pool, with a crab on its edge. At the other end there is a sand cove.',
+        photo: { src: IMG.waterfallTable, alt: 'Single solid wood slab table with a foam waterfall and a blue resin pool' },
+        href: '/product/waterfall-cove-slab-table',
+      },
+      {
+        tag: 'Sand and shells',
+        name: 'Beach Table',
+        text: 'Deep blue sea fading into turquoise, foam waves and a sand shore with shells, twigs and a starfish.',
+        photo: { src: IMG.beachTable, alt: 'Beach-style epoxy resin table with white foam waves and a sand shore' },
+        href: '/product/beach-shore-resin-table',
+      },
+    ],
+  },
   steps: { heading: 'How we make your table', items: STEPS },
   brief: {
     heading: 'Send us this and we will quote it',

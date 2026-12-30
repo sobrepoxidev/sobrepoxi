@@ -69,6 +69,26 @@ export const tablesEs: LandingCopy = {
       ['Efectos y encapsulados', 'Un color parejo lleva menos trabajo que varias capas, espuma de mar o conchas.'],
     ],
   },
+  cases: {
+    heading: 'Dos mesas que salieron de nuestro taller',
+    sub: 'Trabajos hechos por nosotros, con su proceso en fotos y video.',
+    items: [
+      {
+        tag: 'Un solo tablón',
+        name: 'Mesa Cascada',
+        text: 'El hueco que traía la madera se volvió una cascada que cae en una poza azul, con un cangrejo en la orilla. En la otra punta hay una caleta de arena.',
+        photo: { src: IMG.waterfallTable, alt: 'Mesa de un solo tablón de madera maciza con cascada de espuma y poza de resina azul' },
+        href: '/product/waterfall-cove-slab-table',
+      },
+      {
+        tag: 'Arena y caracoles',
+        name: 'Mesa Playa',
+        text: 'Mar azul profundo que pasa a turquesa, olas de espuma y una orilla de arena con caracoles, ramitas y una estrella de mar.',
+        photo: { src: IMG.beachTable, alt: 'Mesa de resina epóxica tipo playa con olas de espuma blanca y orilla de arena' },
+        href: '/product/beach-shore-resin-table',
+      },
+    ],
+  },
   steps: { heading: 'Cómo hacemos tu mesa', items: STEPS },
   brief: {
     heading: 'Mandanos esto y te cotizamos',
