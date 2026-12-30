@@ -41,7 +41,7 @@ export default function CategoryCarousel({ locale, categories, className = "" }:
 
   return (
     <div className={`overflow-x-auto whitespace-nowrap scrollbar-hide max-w-[1500px] mx-auto w-full  ${className}`}>
-      <div className="flex space-x-2 py-1 sm:items-center sm:justify-center">
+      <div className="flex space-x-2 py-1 sm:mx-auto sm:w-max sm:items-center">
         {cats.map((cat, index) => {
           const name = displayName(cat);
           const href = `/search?category=${cat.id}`;

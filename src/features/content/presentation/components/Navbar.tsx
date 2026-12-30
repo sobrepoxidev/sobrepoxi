@@ -96,7 +96,7 @@ export default async function Navbar({ locale }: { locale: string }) {
 
 
         {/* Client-side interactivity (Center and Right) */}
-        <div className="flex-grow flex items-center justify-end">
+        <div className="flex min-w-0 flex-grow items-center justify-end">
           <NavbarClient
             locale={locale}
             session={session}
