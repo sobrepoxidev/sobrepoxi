@@ -10,6 +10,7 @@ import PaginationControls from '../PaginationControls';
 import ProductCard from '../ProductCard';
 import { createBrowserSupabaseClient } from '@/shared/supabase/client';
 import { Database } from '@/shared/types/database';
+import { DUPLICATE_NAMES_FILTER } from '@/shared/seo/duplicateProducts';
 
 // Número de productos por página
 const PRODUCTS_PER_PAGE = 12;
@@ -149,7 +150,8 @@ export default function SearchResultsPage({ locale }: { locale: string }) {
             'id, name, name_es, name_en, description, colon_price, dolar_price, media, category_id, discount_percentage, created_at',
             { count: 'exact' },
           )
-          .eq('is_active', true);
+          .eq('is_active', true)
+          .not('name', 'in', DUPLICATE_NAMES_FILTER);
 
         if (categoryIds !== null) q = q.in('category_id', categoryIds);
 

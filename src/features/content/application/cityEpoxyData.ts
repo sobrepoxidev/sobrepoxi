@@ -158,7 +158,7 @@ export const CITY_CONFIGS: CityEpoxyConfig[] = [
         {
           question: "¿Las brumas vespertinas afectan el piso ya instalado?",
           answer:
-            "No. Una vez curado completamente (72 horas), el piso epóxico es 100% impermeable. Las brumas y la humedad ambiental no lo afectan en absoluto. De hecho, la superficie sin juntas es ideal para el clima húmedo de Cartago porque no acumula moho como las baldosas.",
+            "No. Una vez curado completamente (entre 5 y 7 días), el piso epóxico es 100% impermeable. Las brumas y la humedad ambiental no lo afectan en absoluto. De hecho, la superficie sin juntas es ideal para el clima húmedo de Cartago porque no acumula moho como las baldosas.",
         },
       ],
       en: [
@@ -180,7 +180,7 @@ export const CITY_CONFIGS: CityEpoxyConfig[] = [
         {
           question: "Do evening mists affect an already-installed floor?",
           answer:
-            "No. Once fully cured (72 hours), the epoxy floor is 100% waterproof. Mists and ambient humidity don't affect it at all. In fact, the seamless surface is ideal for Cartago's humid climate because it doesn't accumulate mold like tiles do.",
+            "No. Once fully cured (5 to 7 days), the epoxy floor is 100% waterproof. Mists and ambient humidity don't affect it at all. In fact, the seamless surface is ideal for Cartago's humid climate because it doesn't accumulate mold like tiles do.",
         },
       ],
     },

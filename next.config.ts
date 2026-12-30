@@ -2,18 +2,9 @@
 import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 import { DUPLICATE_PRODUCTS } from './src/shared/seo/duplicateProducts';
+import { GUIDE_SLUG_PAIRS } from './src/shared/seo/guideSlugPairs';
 
 const withNextIntl = createNextIntlPlugin('./src/shared/i18n/request.tsx');
-
-const GUIDE_SLUG_PAIRS: [es: string, en: string][] = [
-  ['pisos-epoxicos-para-cocheras', 'epoxy-flooring-garages'],
-  ['pisos-epoxicos-modernos-para-interiores', 'modern-epoxy-floors-interiors'],
-  ['tipos-de-resina-epoxica', 'types-of-epoxy-resin'],
-  ['mantenimiento-pisos-epoxicos', 'epoxy-floor-maintenance'],
-  ['disenos-pisos-epoxicos-tendencias', 'epoxy-floor-design-trends'],
-  ['muebles-resina-epoxica-guia', 'epoxy-resin-furniture-guide'],
-  ['pisos-epoxicos-para-negocios', 'epoxy-floors-for-businesses'],
-];
 
 const SPANISH_ONLY_GUIDES: Record<string, string> = {
   'precios-pisos-epoxicos-costa-rica': 'resina-epoxica-para-pisos',

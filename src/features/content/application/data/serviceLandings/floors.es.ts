@@ -52,7 +52,7 @@ export const residentialEs: LandingCopy = {
       { name: 'Cochera', text: 'Escamas decorativas: tienen textura, disimulan el polvo y aguantan aceite, llantas y agua.', image: IMG.flakes, alt: 'Piso epóxico con escamas decorativas, acabado recomendado para cocheras', href: '/guias/pisos-epoxicos-para-cocheras' },
       { name: 'Cocina', text: 'Color sólido autonivelante con acabado antideslizante. No hay fragua que se manche de grasa.', image: IMG.solid, alt: 'Piso epóxico autonivelante de color sólido, liso y sin juntas', href: '/guias/pisos-epoxicos-modernos-para-interiores' },
       { name: 'Pasillos y garaje techado', text: 'Negro con destellos: refleja la luz y hace ver más amplio un espacio angosto.', image: IMG.sparkleGarage, alt: 'Garaje angosto con piso epóxico negro con destellos', href: '/product/black-sparkle-epoxy-floor' },
-      { name: 'Terraza y corredor', text: 'Resina con textura antideslizante y capa protectora contra el sol, para que no se ponga amarilla.', image: IMG.terrace, alt: 'Terraza con piso de resina color arena con vetas turquesa y conchas encapsuladas', href: '/product/shell-reef-terrace-floor' },
+      { name: 'Terraza y corredor', text: 'Resina con textura antideslizante y capa protectora que retrasa el cambio de tono por el sol.', image: IMG.terrace, alt: 'Terraza con piso de resina color arena con vetas turquesa y conchas encapsuladas', href: '/product/shell-reef-terrace-floor' },
     ],
   },
   table: {
@@ -143,7 +143,7 @@ export const decorativeEs: LandingCopy = {
       { name: 'Efecto mármol blanco y dorado', text: 'Base clara con vetas grises y doradas. Da luz y combina con casi cualquier mueble.', image: IMG.marbleGold, alt: 'Piso epóxico decorativo efecto mármol blanco con vetas doradas', href: '/product/beige-gold-epoxy-floor' },
       { name: 'Efecto mármol gris', text: 'Vetas largas en grises con toques dorados, para áreas sociales y pasillos amplios.', image: IMG.marbleGray, alt: 'Piso epóxico decorativo efecto mármol gris y dorado de alto brillo' },
       { name: 'Negro con vetas doradas', text: 'Fondo negro profundo y líneas doradas finas. Es el que más llama la atención en una entrada.', image: IMG.blackGold, alt: 'Piso epóxico negro brillante con vetas doradas', href: '/product/black-mirror-epoxy-floor' },
-      { name: 'Sparkle o escarchado', text: 'Negro con destellos que se mueven con la luz. Luce en baños, tiendas y garajes.', image: IMG.sparkleHall, alt: 'Piso epóxico escarchado negro con destellos plateados', href: '/product/black-sparkle-epoxy-floor' },
+      { name: 'Sparkle o escarchado', text: 'Negro con destellos que se mueven con la luz. Luce en baños, tiendas y garajes.', image: IMG.sparkleHall, alt: 'Piso epóxico escarchado negro con destellos', href: '/product/black-sparkle-epoxy-floor' },
       { name: 'Magma', text: 'Rojo profundo con vetas orgánicas. Un piso para que se hable de él.', image: IMG.magma, alt: 'Piso epóxico decorativo rojo con efecto magma', href: '/product/piso-epoxico-rojo-magma' },
       { name: 'Playa con encapsulados', text: 'Tono arena, vetas turquesa y conchas dentro de la resina, pensado para terrazas.', image: IMG.terrace, alt: 'Piso de resina tipo playa con conchas y vetas turquesa', href: '/product/shell-reef-terrace-floor' },
       { name: 'Escamas decorativas', text: 'Partículas de varios colores con textura. El más práctico cuando hay agua o mucho paso.', image: IMG.flakes, alt: 'Piso epóxico con escamas decorativas multicolor' },
@@ -186,11 +186,11 @@ export const decorativeEs: LandingCopy = {
   },
   faqs: [
     { question: '¿Qué son los pisos epóxicos 3D?', answer: 'Son pisos de resina con pigmentos metálicos que dan sensación de profundidad. Algunos llevan una imagen impresa bajo la resina transparente, pero lo que más se instala en casas y comercios es el metálico, porque el efecto se logra sin foto y no pasa de moda.' },
-    { question: '¿Qué es un piso escarchado?', answer: 'Es un piso epóxico con partículas brillantes dentro de la resina, también llamado sparkle. El más pedido es el negro con destellos plateados.' },
+    { question: '¿Qué es un piso escarchado?', answer: 'Es un piso epóxico con partículas brillantes dentro de la resina, también llamado sparkle. Se puede hacer con destellos plateados o dorados; el más conocido es el de fondo negro.' },
     { question: '¿El piso queda igual a la foto?', answer: 'Queda en la misma línea de color y efecto, no idéntico. La resina se mueve sola mientras se asienta y eso hace único cada piso. Por eso se aprueba una muestra de color antes de instalar.' },
     { question: '¿Cuánto cuesta un piso epóxico con diseño?', answer: PRICE_ANSWER },
     { question: '¿Se puede poner un logotipo o un dibujo?', answer: 'Sí. Se puede encapsular un logotipo o combinar dos colores con una línea definida. Mandanos el archivo y las medidas para decirte cómo se vería mejor.' },
-    { question: '¿Los colores se ponen amarillos con el sol?', answer: 'La resina epóxica sin protección sí cambia de tono con el sol directo. Se evita con una capa final de poliuretano o poliaspártico con resistencia a los rayos ultravioleta, sobre todo en terrazas y junto a ventanales.' },
+    { question: '¿Los colores se ponen amarillos con el sol?', answer: 'La resina epóxica sin protección sí cambia de tono con el sol directo. Se reduce mucho con una capa final de poliuretano o poliaspártico con resistencia a los rayos ultravioleta, sobre todo en terrazas y junto a ventanales.' },
   ],
   related: {
     heading: 'Seguí explorando',
@@ -323,8 +323,8 @@ export const industrialEs: LandingCopy = {
     sub: 'Lo que cambia de un piso a otro es el uso, no solo el color.',
     items: [
       { name: 'Bodegas y centros de distribución', text: 'Superficie resistente a la abrasión de llantas, con carriles y zonas de carga demarcadas.', image: IMG.warehouse, alt: 'Piso epóxico industrial en bodega con estanterías y demarcación amarilla' },
-      { name: 'Plantas de alimentos y cocinas', text: 'Sin juntas donde se acumulen residuos, lavable y con textura para trabajar en húmedo.', image: IMG.foodPlant, alt: 'Antes y después de un piso epóxico en planta de alimentos' },
-      { name: 'Talleres mecánicos', text: 'Resiste aceite, combustible y líquido de frenos. Una mancha se limpia, no se queda en la losa.', image: IMG.industrial, alt: 'Piso epóxico industrial oscuro y brillante en una nave con estanterías' },
+      { name: 'Plantas de alimentos y cocinas', text: 'Sin juntas donde se acumulen residuos, lavable y con textura para trabajar en húmedo.', image: IMG.foodPlant, alt: 'Piso epóxico gris continuo con canal de desagüe de acero en planta de alimentos' },
+      { name: 'Talleres mecánicos', text: 'Resiste aceite y combustible. Los derrames quedan sobre el piso y no en la losa; los productos fuertes se limpian pronto.', image: IMG.industrial, alt: 'Piso epóxico industrial oscuro y brillante en una nave con estanterías' },
       { name: 'Fábricas y manufactura', text: 'Refuerzo con cuarzo donde hay impacto de herramientas o maquinaria pesada.', image: IMG.distribution, alt: 'Nave industrial con piso epóxico de alto tránsito' },
       { name: 'Oficinas, clínicas y tiendas', text: 'Color sólido autonivelante: imagen limpia y mantenimiento sencillo.', image: IMG.solid, alt: 'Piso epóxico autonivelante para oficinas y clínicas', href: '/guias/pisos-epoxicos-para-negocios' },
       { name: 'Gimnasios y parqueos', text: 'Escamas con textura antideslizante que disimulan el uso diario.', image: IMG.flakes, alt: 'Piso epóxico con escamas para parqueos y gimnasios' },

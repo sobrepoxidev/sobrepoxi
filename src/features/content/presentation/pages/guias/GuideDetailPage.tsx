@@ -19,6 +19,7 @@ import { generateBreadcrumbSchema, generateFAQSchema } from "@/shared/seo/struct
 import { SEO_CONFIG } from "@/shared/seo/seoConfig";
 import { buildWhatsAppUrl } from "@/shared/contact/whatsapp";
 import { getGuideLanding } from "../../../application/guides/guideLanding";
+import { getGuidePaths } from "../../../application/guides/guideTranslations";
 import FloorCalculator from "../../components/FloorCalculator";
 import {
   Clock,
@@ -91,6 +92,7 @@ export async function generateMetadata({
     title: foundGuide.metaTitle,
     description: foundGuide.metaDescription,
     keywords: foundGuide.keywords,
+    localizedPaths: getGuidePaths(slug, locale),
   });
 }
 

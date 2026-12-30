@@ -185,7 +185,7 @@ const guidesES: Guide[] = [
 <li><strong>Elementos decorativos:</strong> Escamas, pigmentos metálicos o diseños personalizados</li>
 <li><strong>Sello protector (topcoat):</strong> Capa final de poliuretano o poliaspártico que protege contra rayos UV y abrasión</li>
 </ol>
-<p><strong>Tiempo total:</strong> 3-5 días dependiendo del sistema y las condiciones climáticas. El piso está listo para tráfico peatonal a las 24 horas y vehicular a las 72 horas.</p>`
+<p><strong>Tiempo total:</strong> 3-5 días dependiendo del sistema y las condiciones climáticas. El piso está listo para tráfico peatonal a las 24 horas y para meter el carro a los 7 días.</p>`
       },
       {
         heading: "¿Cuánto cuesta un piso epóxico para cochera en Costa Rica?",
@@ -227,7 +227,7 @@ const guidesES: Guide[] = [
       { question: "¿El piso epóxico se pone resbaloso cuando está mojado?", answer: "Los sistemas con escamas decorativas o aditivos antideslizantes proporcionan excelente tracción incluso mojados. Siempre recomendamos incluir textura antideslizante para cocheras." },
       { question: "¿Se puede instalar piso epóxico sobre concreto viejo?", answer: "Sí, siempre que el concreto esté estructuralmente sano. Se realizan reparaciones de grietas y un perfilado profesional antes de la aplicación para garantizar adherencia perfecta." },
       { question: "¿El aceite de carro mancha el piso epóxico?", answer: "No. Una de las principales ventajas del epóxico es su resistencia a manchas de aceite, gasolina y otros químicos automotrices. Se limpian fácilmente con agua y jabón." },
-      { question: "¿Cuánto tiempo toma instalar el piso epóxico en la cochera?", answer: "La instalación completa toma entre 3 y 5 días. Podrás caminar sobre el piso a las 24 horas y estacionar vehículos a las 72 horas aproximadamente." }
+      { question: "¿Cuánto tiempo toma instalar el piso epóxico en la cochera?", answer: "La instalación completa toma entre 3 y 5 días. Podrás caminar sobre el piso a las 24 horas y estacionar vehículos a los 7 días, cuando termina de curar." }
     ],
     relatedSlugs: ["tipos-de-resina-epoxica", "pisos-epoxicos-modernos-para-interiores", "mantenimiento-pisos-epoxicos"],
     ctaText: "¿Listo para transformar tu cochera? Solicita tu cotización gratuita",
@@ -320,7 +320,7 @@ const guidesES: Guide[] = [
       { question: "¿Los pisos epóxicos son fríos para interiores?", answer: "Tienen una temperatura similar al concreto. Son compatibles con sistemas de calefacción radiante y en climas como el de Costa Rica, su frescura es en realidad una ventaja." },
       { question: "¿Se puede poner piso epóxico sobre cerámica existente?", answer: "En muchos casos sí, dependiendo del estado de la cerámica. Se realiza una evaluación técnica para determinar si es necesario retirar el piso existente o si se puede aplicar directamente." },
       { question: "¿Los pisos epóxicos se ponen amarillos con el tiempo?", answer: "Los sistemas con topcoat de poliuretano alifático o poliaspártico están diseñados para resistir el amarillamiento por rayos UV. Es importante usar el sistema correcto para interiores con mucha luz natural." },
-      { question: "¿Son seguros los pisos epóxicos para niños y mascotas?", answer: "Sí. Una vez curados completamente (72 horas), los pisos epóxicos son inertes, no tóxicos y no emiten gases. Son una superficie higiénica ideal para familias con niños y mascotas." }
+      { question: "¿Son seguros los pisos epóxicos para niños y mascotas?", answer: "Sí. Una vez curados completamente (entre 5 y 7 días), los pisos epóxicos son inertes, no tóxicos y no emiten gases. Son una superficie higiénica ideal para familias con niños y mascotas." }
     ],
     relatedSlugs: ["pisos-epoxicos-para-cocheras", "disenos-pisos-epoxicos-tendencias", "tipos-de-resina-epoxica"],
     ctaText: "¿Quieres ver cómo luciría un piso epóxico en tu hogar? Agenda una consulta de diseño",
@@ -879,7 +879,7 @@ const guidesES: Guide[] = [
       }
     ],
     faqs: [
-      { question: "¿Cuánto tiempo toma instalar un piso epóxico en la cochera?", answer: "Entre 3 y 5 días laborables: 1 día de preparación (esmerilado, reparación), 1-2 días de aplicación de capas, y 24-72 horas de curado antes de poder estacionar vehículos. El tiempo exacto depende del sistema y condiciones climáticas." },
+      { question: "¿Cuánto tiempo toma instalar un piso epóxico en la cochera?", answer: "Entre 3 y 5 días laborables: 1 día de preparación (esmerilado, reparación), 1-2 días de aplicación de capas, y luego el curado: se camina a las 24 horas y se estaciona a los 7 días. El tiempo exacto depende del sistema y condiciones climáticas." },
       { question: "¿Puedo usar la cochera durante la instalación?", answer: "No. Necesitas retirar tu vehículo durante los 3-5 días que dura el proceso y mantener el área libre de tráfico hasta el curado completo. Planifica un estacionamiento alternativo." },
       { question: "¿El piso epóxico de cochera resiste el peso de un SUV o pickup?", answer: "Sí. Un sistema epóxico profesional (100% sólidos o tricapa) soporta sin problema el peso de vehículos pesados, incluyendo SUVs, pickups y hasta vehículos comerciales. La resistencia a compresión supera los 10,000 PSI." },
       { question: "¿Cuál es la mejor época del año para instalar piso epóxico en Costa Rica?", answer: "La época seca (diciembre a abril) es ideal porque la humedad ambiental es menor, lo que favorece el curado. Sin embargo, con sistemas modernos como poliaspártico, se puede instalar en cualquier época con las precauciones adecuadas." }
@@ -918,7 +918,7 @@ const guidesES: Guide[] = [
         heading: "Factores que determinan el precio",
         content: `<p>Cada mesa de resina es única y su precio depende de estos factores clave:</p>
 <ul>
-<li><strong>Tipo de madera:</strong> Maderas costarricenses premium (guapinol, cristóbal, ronrón) o importadas (nogal, roble) afectan el costo. El borde vivo (live edge) suma valor por su carácter único</li>
+<li><strong>Tipo de madera:</strong> Maderas de Costa Rica (guanacaste, cenízaro, guapinol) o importadas (nogal, roble) afectan el costo. El borde vivo (live edge) suma valor por su carácter único</li>
 <li><strong>Volumen de resina:</strong> A mayor ancho del "río" de resina, mayor cantidad de material (deep pour premium). Una mesa río de 15 cm de ancho usa mucha más resina que una de 5 cm</li>
 <li><strong>Tamaño total:</strong> Mesas de comedor grandes requieren más madera, resina y horas de lijado progresivo</li>
 <li><strong>Complejidad del diseño:</strong> Efectos de color (océano, galaxia, mármol), encapsulados de objetos, o diseños personalizados suman horas de trabajo artesanal</li>
@@ -942,7 +942,7 @@ const guidesES: Guide[] = [
 <ul>
 <li><strong>Empieza con una mesa de centro:</strong> Más accesible que un comedor grande y te permite tener una pieza artesanal de calidad</li>
 <li><strong>Reduce el ancho del "río":</strong> Una mesa con río de resina angosto (5-8 cm) usa menos material y cuesta menos que una de río amplio</li>
-<li><strong>Elige maderas locales:</strong> El guapinol, ronrón o cenízaro costarricenses son hermosos y más accesibles que importadas</li>
+<li><strong>Elige maderas locales:</strong> El guanacaste, el cenízaro o el guapinol costarricenses son hermosos y más accesibles que importadas</li>
 <li><strong>Simplifica el color:</strong> Una resina transparente o de un solo color cuesta menos que efectos multicapa complejos</li>
 <li><strong>Pregunta por stock:</strong> Algunos artesanos tienen piezas terminadas a precio menor que un encargo a medida</li>
 </ul>
@@ -1365,7 +1365,7 @@ const guidesEN: Guide[] = [
       { question: "Does epoxy flooring get slippery when wet?", answer: "Decorative flake systems or anti-slip additives provide excellent traction even when wet. We always recommend including anti-slip texture for garages." },
       { question: "Can epoxy flooring be installed over old concrete?", answer: "Yes, as long as the concrete is structurally sound. Crack repairs and professional profiling are performed before application to guarantee perfect adhesion." },
       { question: "Does car oil stain epoxy flooring?", answer: "No. One of the main advantages of epoxy is its resistance to oil, gasoline and other automotive chemical stains. They clean easily with water and soap." },
-      { question: "How long does it take to install epoxy flooring in a garage?", answer: "The complete installation takes between 3 and 5 days. You can walk on the floor after 24 hours and park vehicles after approximately 72 hours." }
+      { question: "How long does it take to install epoxy flooring in a garage?", answer: "The complete installation takes between 3 and 5 days. You can walk on the floor after 24 hours and park vehicles after 7 days, once it has fully cured." }
     ],
     relatedSlugs: ["types-of-epoxy-resin", "modern-epoxy-floors-interiors", "epoxy-floor-maintenance"],
     ctaText: "Ready to transform your garage? Request your free quote",
@@ -1458,7 +1458,7 @@ const guidesEN: Guide[] = [
       { question: "Are epoxy floors cold for interiors?", answer: "They have a similar temperature to concrete. They are compatible with radiant heating systems and in climates like Costa Rica, their freshness is actually an advantage." },
       { question: "Can epoxy flooring be installed over existing ceramic tile?", answer: "In many cases yes, depending on the state of the ceramic. A technical evaluation is performed to determine if it's necessary to remove the existing floor or if it can be applied directly." },
       { question: "Do epoxy floors yellow over time?", answer: "Systems with aliphatic polyurethane or polyaspartic topcoat are designed to resist yellowing from UV rays. It's important to use the correct system for interiors with lots of natural light." },
-      { question: "Are epoxy floors safe for children and pets?", answer: "Yes. Once fully cured (72 hours), epoxy floors are inert, non-toxic and don't emit gases. They are a hygienic surface ideal for families with children and pets." }
+      { question: "Are epoxy floors safe for children and pets?", answer: "Yes. Once fully cured (5 to 7 days), epoxy floors are inert, non-toxic and don't emit gases. They are a hygienic surface ideal for families with children and pets." }
     ],
     relatedSlugs: ["epoxy-flooring-garages", "epoxy-floor-design-trends", "types-of-epoxy-resin"],
     ctaText: "Want to see how an epoxy floor would look in your home? Schedule a design consultation",

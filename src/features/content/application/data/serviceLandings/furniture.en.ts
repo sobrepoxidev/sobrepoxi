@@ -22,7 +22,7 @@ export const tablesEn: LandingCopy = {
   parent: { label: 'Wood and resin furniture', href: '/luxury-furniture' },
   eyebrow: 'River tables · Dining · Coffee · Bar',
   h1Main: 'Epoxy resin and wood tables',
-  h1Lead: 'river tables made to measure in Costa Rica',
+  h1Lead: 'river style, made to measure in Costa Rica',
   lede: 'Two live edge slabs with a channel of resin between them. You choose the size, wood, river color and base; the grain does the rest and never repeats.',
   heroAlt: 'Guanacaste wood river table with blue resin and a steel base in a dining room',
   waMessage: 'Hello SobrePoxi, I would like a quote for a resin and wood table',
@@ -83,7 +83,7 @@ export const tablesEn: LandingCopy = {
   },
   faqs: [
     { question: 'How much does a river table cost in Costa Rica?', answer: 'It is quoted to measure based on size, wood, river width and base. Send us the measurements and a photo of the space by WhatsApp and we will give you a quote for your table.' },
-    { question: 'What wood do you use?', answer: 'Costa Rican woods such as guanacaste, cenízaro, laurel, cristóbal and roble sabana. Guanacaste is the most requested for river tables, for its wide slabs and strong grain.' },
+    { question: 'What wood do you use?', answer: 'Costa Rican woods such as guanacaste, cenízaro, laurel and roble sabana. Guanacaste is the most requested for river tables, for its wide slabs and strong grain.' },
     { question: 'Can it take heat and liquids?', answer: 'Liquids wipe off with a damp cloth. Direct heat can mark the resin, so pots and serving dishes go on a trivet, as on any fine wooden table.' },
     { question: 'Does the resin turn yellow?', answer: 'With direct sun every day, any resin changes tone over the years. Under a roof and with a protective finish it holds up much better. If it is going on a terrace, tell us how much sun it gets.' },
     { question: 'How long does it take to make?', answer: 'It depends on size and design, and is confirmed in the quote. The resin is poured in layers and has to cure before sanding, so it is not a piece made overnight.' },
@@ -114,7 +114,7 @@ export const furnitureEn: LandingCopy = {
   crumb: 'Wood and resin furniture',
   eyebrow: 'Made to measure in Costa Rica',
   h1Main: 'Wood and epoxy resin furniture',
-  h1Lead: 'high-end pieces for homes, hotels and offices',
+  h1Lead: 'high-end, for homes, hotels and offices',
   lede: 'Bar counters, desks, kitchen islands, consoles, headboards and tables in solid wood with resin. Each is designed for a specific space and made one at a time.',
   heroAlt: 'Dining room with a solid wood and blue resin table on a steel base',
   waMessage: 'Hello SobrePoxi, I would like a quote for a piece of wood and resin furniture',
@@ -123,7 +123,7 @@ export const furnitureEn: LandingCopy = {
     heading: 'Furniture that does not come from a catalog',
     paragraphs: [
       'Solid wood comes with cracks, knots and irregular edges that mass-produced furniture throws out. Here it is the other way around: resin fills those gaps with color and turns the flaw into the center of the piece.',
-      'We work with homeowners, restaurants, hotels and designers who already know which space they want to solve. We start with a measurement and an idea, and end with a piece that fits to the centimeter.',
+      'We work with homeowners, restaurants, hotels and designers who already know which space they want to furnish. We start with a measurement and an idea, and end with a piece that fits to the centimeter.',
     ],
   },
   options: {
@@ -134,7 +134,7 @@ export const furnitureEn: LandingCopy = {
       { name: 'Bar counters and breakfast bars', text: 'Río Celeste bar: 2.8 m of live edge cenízaro with a sky blue resin river.', image: IMG.rioCelesteBar, alt: 'Cenízaro wood bar counter with a sky blue resin river', href: '/product/rio-celeste-bar-counter' },
       { name: 'Kitchen islands and countertops', text: 'Papagayo island: a 220 × 90 cm top with resin in sea tones.', image: IMG.papagayoIsland, alt: 'Kitchen island with a blue and turquoise epoxy resin countertop', href: '/product/papagayo-river-kitchen-island' },
       { name: 'Desks', text: 'Arenal desk: 150 × 70 cm in laurel with black resin and magma red veins.', image: IMG.arenalDesk, alt: 'Laurel wood desk with a black and red resin river', href: '/product/arenal-lava-desk' },
-      { name: 'Consoles and entryways', text: 'Sunset console: 160 × 40 cm in cristóbal with coral resin and a steel base.', image: IMG.sunsetConsole, alt: 'Cristóbal wood console table with coral resin', href: '/product/sunset-reef-console-table' },
+      { name: 'Consoles and entryways', text: 'Sunset console: 160 × 40 cm in reddish wood with coral resin and a steel base.', image: IMG.sunsetConsole, alt: 'Reddish wood console table with coral resin', href: '/product/sunset-reef-console-table' },
       { name: 'Bed headboards', text: 'Surf headboard: cenízaro planks crossed by a band of blue resin.', image: IMG.headboard, alt: 'Cenízaro bed headboard with a band of blue resin', href: '/product/surf-reef-bed-headboard' },
       { name: 'Bathroom vanity tops', text: 'Solid guanacaste with resin, ready for a countertop basin.', image: IMG.vanity, alt: 'Guanacaste and blue resin bathroom vanity top', href: '/product/river-bathroom-vanity-top' },
       { name: 'Benches and shelves', text: 'Pieces for porches, hallways and walls that need an accent.', image: IMG.bench, alt: 'Roble sabana log bench with cracks filled with aqua green resin', href: '/product/mangrove-river-bench' },
@@ -142,13 +142,12 @@ export const furnitureEn: LandingCopy = {
   },
   table: {
     heading: 'Woods for resin furniture',
-    sub: 'The wood sets the character of the piece. These are the ones we use most.',
+    sub: 'The wood sets the character of the piece. These are some of the ones we work with.',
     columns: ['Wood', 'How it looks', 'Where it shines'],
     rows: [
       ['Guanacaste', 'Warm brown, wide grain and large slabs', 'River tables, dining and coffee tables'],
       ['Cenízaro', 'Dark brown with strong contrast', 'Bar counters and headboards'],
       ['Laurel', 'Light to dark brown, with fine lines', 'Desks and shelves'],
-      ['Cristóbal', 'Reddish, dense, with dark veins', 'Consoles and accent pieces'],
       ['Roble sabana', 'Light, sand toned', 'Benches and bright rooms'],
     ],
   },
@@ -194,5 +193,5 @@ export const furnitureEn: LandingCopy = {
       { label: 'Luxury epoxy floors', href: '/pisos-epoxicos-premium', note: 'The floor that goes with the furniture' },
     ],
   },
-  final: { lead: 'Tell us', main: 'which space you want to solve', sub: 'With a measurement and a photo we start designing your piece.' },
+  final: { lead: 'Tell us', main: 'which space you want to furnish', sub: 'With a measurement and a photo we start designing your piece.' },
 };

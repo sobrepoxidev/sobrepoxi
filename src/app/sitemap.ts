@@ -12,7 +12,7 @@
 //   que Google aprende a ignorar.
 import type { MetadataRoute } from 'next'
 import slugify from 'slugify'
-import { getAllGuideSlugs, VIDEO_SLUGS, getVideoEntry, getVideoFileUrls } from '@/features/content'
+import { getAllGuideSlugs, getGuidePaths, VIDEO_SLUGS, getVideoEntry, getVideoFileUrls } from '@/features/content'
 import { DUPLICATE_PRODUCTS } from '@/shared/seo/duplicateProducts'
 
 const SITE = 'https://sobrepoxi.com'
@@ -58,16 +58,17 @@ function hreflangs(base: string): { languages: Record<string, string> } {
   }
 }
 
-// Las guías de pisos tienen slug distinto en cada idioma, así que declarar el par
-// cruzado apuntaba a una URL que devuelve "Página no encontrada" y Google
-// descartaba el clúster de hreflang completo. Aquí sólo se declaran los idiomas
-// en los que el slug existe de verdad.
-function guideHreflangs(slug: string, existing: Set<string>): { languages: Record<string, string> } {
-  const languages: Record<string, string> = {}
-  if (existing.has(`es:${slug}`)) languages['es-cr'] = `${SITE}/es/guias/${slug}`
-  if (existing.has(`en:${slug}`)) languages['en-us'] = `${SITE}/en/guias/${slug}`
-  languages['x-default'] = languages['es-cr'] ?? languages['en-us']
-  return { languages }
+// Las guías de pisos cambian de slug según el idioma y algunas sólo existen en
+// español: se declara la dirección real de cada traducción, o ninguna.
+function guideHreflangs(slug: string, locale: 'es' | 'en'): { languages: Record<string, string> } {
+  const { es, en } = getGuidePaths(slug, locale)
+  return {
+    languages: {
+      ...(es && { 'es-cr': `${SITE}${es}` }),
+      ...(en && { 'en-us': `${SITE}${en}` }),
+      'x-default': `${SITE}${es ?? en}`,
+    },
+  }
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -153,7 +154,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // que no existen y generaban Soft 404. lastmod sale de la fecha real de
   // actualización de la guía, no de la hora en que se regeneró el sitemap.
   const guideSlugs = getAllGuideSlugs()
-  const existingGuides = new Set(guideSlugs.map(({ slug, locale }) => `${locale}:${slug}`))
 
   for (const { slug, locale, updatedDate } of guideSlugs) {
     guideEntries.push({
@@ -161,7 +161,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(updatedDate),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
-      alternates: guideHreflangs(slug, existingGuides),
+      alternates: guideHreflangs(slug, locale),
     })
   }
 

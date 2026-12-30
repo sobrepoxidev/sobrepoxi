@@ -169,8 +169,10 @@ export function buildMetadata(opts: {
     };
   };
   overrides?: Metadata;
+  /** Paths per language when they differ or when a translation is missing. */
+  localizedPaths?: Partial<Record<"es" | "en", string>>;
 }): Metadata {
-  const { locale, pathname, title, description, keywords, image, robots, overrides } = opts;
+  const { locale, pathname, title, description, keywords, image, robots, overrides, localizedPaths } = opts;
   const t = SEO_TEXT[locale];
   const config = SEO_CONFIG;
 
@@ -223,8 +225,10 @@ export function buildMetadata(opts: {
   // Strip query params and locale for hreflang alternates
   const cleanPath = pathname.replace(/\?.*$/, "").replace(`/${locale}`, "");
 
-  // x-default should always point to the default locale (es) version
-  const xDefaultUrl = `${config.siteUrl}/es${cleanPath}`;
+  const paths = localizedPaths ?? { es: `/es${cleanPath}`, en: `/en${cleanPath}` };
+
+  // x-default points to the default locale (es) when that version exists
+  const xDefaultUrl = `${config.siteUrl}${paths.es ?? paths.en}`;
 
   /* --------------------------------------------------------------------- */
   /* Metadatos finales optimizados                                         */
@@ -240,8 +244,8 @@ export function buildMetadata(opts: {
     alternates: {
       canonical: canonicalUrl,
       languages: {
-        "es-CR": `${config.siteUrl}/es${cleanPath}`,
-        "en-US": `${config.siteUrl}/en${cleanPath}`,
+        ...(paths.es && { "es-CR": `${config.siteUrl}${paths.es}` }),
+        ...(paths.en && { "en-US": `${config.siteUrl}${paths.en}` }),
         "x-default": xDefaultUrl
       }
     },

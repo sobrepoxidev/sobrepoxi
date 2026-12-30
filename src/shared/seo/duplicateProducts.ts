@@ -9,3 +9,6 @@ export const DUPLICATE_PRODUCTS: Record<string, string> = {
   'deep-ocean-m-oval-2': 'deep-ocean-m-oval-1',
   'pacific-coast-xl-length-4m-width-2m-2': 'pacific-coast-xl-length-4m-width-2m-1',
 };
+
+/** Value for a PostgREST `not in` filter over `products.name`. */
+export const DUPLICATE_NAMES_FILTER = `(${Object.keys(DUPLICATE_PRODUCTS).join(',')})`;

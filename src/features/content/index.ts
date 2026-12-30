@@ -10,6 +10,8 @@ export { getFooterNavigation } from './application/use-cases/getFooterNavigation
 export { getGuides, getGuideBySlug, getAllGuideSlugs, getRelatedGuides, getGuideCategories } from './application/guides/data';
 export type { Guide, GuideVideo } from './application/guides/data';
 
+export { getGuidePaths } from './application/guides/guideTranslations';
+
 // Videos (educational video catalog + VideoObject helpers)
 export { VIDEO_SLUGS, VIDEO_CATALOG, VIDEO_DURATION_ISO, VIDEO_UPLOAD_DATE, getVideoEntry, getVideos, getVideoFileUrls, buildGuideVideo, buildVideoObjectJsonLd } from './application/guides/videos';
 export type { VideoEntry, VideoLocaleContent, VideoSlug, VideoLocale } from './application/guides/videos';

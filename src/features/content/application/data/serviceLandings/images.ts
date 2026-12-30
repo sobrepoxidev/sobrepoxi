@@ -6,7 +6,7 @@ export const LANDING_IMAGES = {
   livingMarble: `${STORAGE}/web-v2/luxury-floor.webp`,
   warehouse: `${STORAGE}/web-v2/industrial-floor.webp`,
   distribution: `${STORAGE}/blob-mirror/public/industrial.webp`,
-  foodPlant: `${STORAGE}/blob-mirror/public/after-before.webp`,
+  foodPlant: '/epoxy/planta-alimentos.webp',
   marbleGold: `${STORAGE}/web-v2/pisob1.webp`,
   marbleGray: `${STORAGE}/web-v2/pisob2.webp`,
   sparkleHall: `${STORAGE}/web-v2/pisog1.webp`,

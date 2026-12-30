@@ -12,13 +12,11 @@ import PaginationControls from './PaginationControls';
 import { createBrowserSupabaseClient } from '@/shared/supabase/client';
 import { Database } from '@/shared/types/database';
 import ViewedProductsHistory from './ViewedProductsHistory';
-import { DUPLICATE_PRODUCTS } from '@/shared/seo/duplicateProducts';
+import { DUPLICATE_NAMES_FILTER } from '@/shared/seo/duplicateProducts';
 
 type Product = Database['products'];
 type Category = Database['categories'];
 
-// Records that repeat another product: their URL redirects, so no card for them.
-const DUPLICATE_NAMES = `(${Object.keys(DUPLICATE_PRODUCTS).join(',')})`;
 const PRODUCTS_PER_PAGE = 12;
 
 export default function ProductsPageContent() {
@@ -100,7 +98,7 @@ export default function ProductsPageContent() {
           .from('products')
           .select('*, inventory(quantity)', { count: 'exact' });
 
-        query = query.eq('is_active', true).not('name', 'in', DUPLICATE_NAMES);
+        query = query.eq('is_active', true).not('name', 'in', DUPLICATE_NAMES_FILTER);
 
         if (categoryFilter) {
           const parentIds = categories

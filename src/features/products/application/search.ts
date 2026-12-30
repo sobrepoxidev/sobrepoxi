@@ -2,6 +2,7 @@
 
 import { createBrowserSupabaseClient } from '@/shared/supabase/client';
 import { logger } from '@/shared/observability/logger';
+import { DUPLICATE_NAMES_FILTER } from '@/shared/seo/duplicateProducts';
 
 interface MediaItem {
   url: string;
@@ -64,7 +65,8 @@ export async function searchProductsFn(
     const countQuery = supabase
       .from('products')
       .select('id', { count: 'exact' })
-      .or(`${locale === 'es' ? 'name_es' : 'name_en'}.ilike.%${sanitizedQuery}%,description.ilike.%${sanitizedQuery}%`);
+      .or(`${locale === 'es' ? 'name_es' : 'name_en'}.ilike.%${sanitizedQuery}%,description.ilike.%${sanitizedQuery}%`)
+      .not('name', 'in', DUPLICATE_NAMES_FILTER);
 
     if (categoryId !== null) {
       countQuery.eq('category_id', categoryId);
@@ -73,7 +75,8 @@ export async function searchProductsFn(
     let queryBuilder = supabase
       .from('products')
       .select('id, name, name_es, name_en, description, colon_price, dolar_price, media, category_id, discount_percentage, created_at')
-      .or(`${locale === 'es' ? 'name_es' : 'name_en'}.ilike.%${sanitizedQuery}%,description.ilike.%${sanitizedQuery}%`);
+      .or(`${locale === 'es' ? 'name_es' : 'name_en'}.ilike.%${sanitizedQuery}%,description.ilike.%${sanitizedQuery}%`)
+      .not('name', 'in', DUPLICATE_NAMES_FILTER);
 
     if (categoryId !== null) {
       queryBuilder = queryBuilder.eq('category_id', categoryId);

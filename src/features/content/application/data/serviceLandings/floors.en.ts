@@ -52,7 +52,7 @@ export const residentialEn: LandingCopy = {
       { name: 'Garage', text: 'Decorative flakes: textured, they hide dust and stand up to oil, tires and water.', image: IMG.flakes, alt: 'Epoxy floor with decorative flakes, the finish we recommend for garages', href: '/guias/epoxy-flooring-garages' },
       { name: 'Kitchen', text: 'Self-leveling solid color with a non-slip finish. There is no grout to soak up grease.', image: IMG.solid, alt: 'Smooth, seamless self-leveling epoxy floor in a solid color', href: '/guias/modern-epoxy-floors-interiors' },
       { name: 'Hallways and covered garage', text: 'Black with sparkles: it reflects light and makes a narrow space look wider.', image: IMG.sparkleGarage, alt: 'Narrow garage with a black sparkle epoxy floor', href: '/product/black-sparkle-epoxy-floor' },
-      { name: 'Terrace and porch', text: 'Resin with a non-slip texture and a protective coat against the sun, so it does not turn yellow.', image: IMG.terrace, alt: 'Terrace with a sand-colored resin floor with turquoise veins and embedded shells', href: '/product/shell-reef-terrace-floor' },
+      { name: 'Terrace and porch', text: 'Resin with a non-slip texture and a protective coat that slows the color change caused by the sun.', image: IMG.terrace, alt: 'Terrace with a sand-colored resin floor with turquoise veins and embedded shells', href: '/product/shell-reef-terrace-floor' },
     ],
   },
   table: {
@@ -97,7 +97,7 @@ export const residentialEn: LandingCopy = {
     { question: 'How long does installation take?', answer: 'A home of 50 to 100 m² takes 3 to 5 days of work. You can walk on the floor after 24 hours and use it fully after 5 to 7 days.' },
     { question: 'Is it slippery for children or older adults?', answer: 'A very glossy finish can be slippery when wet, just like polished porcelain tile. That is why bathrooms, kitchens, garages and terraces get a non-slip texture.' },
     { question: 'Does it scratch?', answer: 'It holds up well to daily use, but it is not indestructible: dragging heavy furniture or walking with sand on your shoes can leave fine marks. Felt pads on furniture legs and a mat at the entrance solve almost all of it.' },
-    { question: 'How do you clean it?', answer: 'A soft broom or mop with water and mild soap. It needs no wax, and there is no grout to scrub because it has none.' },
+    { question: 'How do you clean it?', answer: 'A soft broom or mop with water and mild soap. It needs no wax, and there is no grout to scrub.' },
   ],
   related: {
     heading: 'Keep exploring',
@@ -143,7 +143,7 @@ export const decorativeEn: LandingCopy = {
       { name: 'White and gold marble effect', text: 'Light base with gray and gold veins. It brightens a room and goes with almost any furniture.', image: IMG.marbleGold, alt: 'White marble effect decorative epoxy floor with gold veins', href: '/product/beige-gold-epoxy-floor' },
       { name: 'Gray marble effect', text: 'Long gray veins with touches of gold, for social areas and wide hallways.', image: IMG.marbleGray, alt: 'High-gloss gray and gold marble effect decorative epoxy floor' },
       { name: 'Black with gold veins', text: 'Deep black background with fine gold lines. The one that draws the most attention at an entrance.', image: IMG.blackGold, alt: 'Glossy black epoxy floor with gold veins', href: '/product/black-mirror-epoxy-floor' },
-      { name: 'Sparkle', text: 'Black with glints that move with the light. It shines in bathrooms, stores and garages.', image: IMG.sparkleHall, alt: 'Black sparkle epoxy floor with silver glitter', href: '/product/black-sparkle-epoxy-floor' },
+      { name: 'Sparkle', text: 'Black with glints that move with the light. It shines in bathrooms, stores and garages.', image: IMG.sparkleHall, alt: 'Black sparkle epoxy floor with glitter', href: '/product/black-sparkle-epoxy-floor' },
       { name: 'Magma', text: 'Deep red with organic veins. A floor people will talk about.', image: IMG.magma, alt: 'Red decorative epoxy floor with a magma effect', href: '/product/piso-epoxico-rojo-magma' },
       { name: 'Beach with embedded shells', text: 'Sand tone, turquoise veins and shells inside the resin, designed for terraces.', image: IMG.terrace, alt: 'Beach style resin floor with shells and turquoise veins', href: '/product/shell-reef-terrace-floor' },
       { name: 'Decorative flakes', text: 'Multicolor particles with texture. The most practical choice where there is water or heavy traffic.', image: IMG.flakes, alt: 'Epoxy floor with multicolor decorative flakes' },
@@ -186,11 +186,11 @@ export const decorativeEn: LandingCopy = {
   },
   faqs: [
     { question: 'What are 3D epoxy floors?', answer: 'They are resin floors with metallic pigments that create a sense of depth. Some have a printed image under clear resin, but what gets installed most in homes and businesses is metallic, because the effect needs no photo and does not go out of style.' },
-    { question: 'What is a sparkle floor?', answer: 'It is an epoxy floor with glitter particles inside the resin. The most requested is black with silver glints.' },
+    { question: 'What is a sparkle floor?', answer: 'It is an epoxy floor with glitter particles inside the resin. It can be made with silver or gold glints; the best known has a black background.' },
     { question: 'Will the floor look exactly like the photo?', answer: 'It will follow the same color and effect, but it will not be identical. The resin moves on its own as it settles, which makes each floor unique. That is why you approve a color sample before installation.' },
     { question: 'How much does a designer epoxy floor cost?', answer: PRICE_ANSWER },
     { question: 'Can you add a logo or a drawing?', answer: 'Yes. A logo can be embedded, or two colors can be combined with a defined line. Send us the file and measurements and we will tell you how it would look best.' },
-    { question: 'Do the colors turn yellow in the sun?', answer: 'Unprotected epoxy resin does change tone in direct sun. A final coat of UV-resistant polyurethane or polyaspartic prevents it, especially on terraces and next to large windows.' },
+    { question: 'Do the colors turn yellow in the sun?', answer: 'Unprotected epoxy resin does change tone in direct sun. A final coat of UV-resistant polyurethane or polyaspartic reduces it a great deal, especially on terraces and next to large windows.' },
   ],
   related: {
     heading: 'Keep exploring',
@@ -323,8 +323,8 @@ export const industrialEn: LandingCopy = {
     sub: 'What changes from one floor to another is the use, not just the color.',
     items: [
       { name: 'Warehouses and distribution centers', text: 'A surface that resists tire abrasion, with marked lanes and loading areas.', image: IMG.warehouse, alt: 'Industrial epoxy floor in a warehouse with shelving and yellow markings' },
-      { name: 'Food plants and kitchens', text: 'No joints where residue builds up, washable and textured for wet work.', image: IMG.foodPlant, alt: 'Before and after of an epoxy floor in a food plant' },
-      { name: 'Auto repair shops', text: 'Resists oil, fuel and brake fluid. A stain wipes off instead of soaking into the slab.', image: IMG.industrial, alt: 'Dark glossy industrial epoxy floor in a warehouse with racks' },
+      { name: 'Food plants and kitchens', text: 'No joints where residue builds up, washable and textured for wet work.', image: IMG.foodPlant, alt: 'Seamless gray epoxy floor with a steel drain channel in a food plant' },
+      { name: 'Auto repair shops', text: 'Resists oil and fuel. Spills stay on the floor and not in the slab; harsh products should be wiped up soon.', image: IMG.industrial, alt: 'Dark glossy industrial epoxy floor in a warehouse with racks' },
       { name: 'Factories and manufacturing', text: 'Quartz reinforcement where tools or heavy machinery cause impact.', image: IMG.distribution, alt: 'Industrial building with a heavy traffic epoxy floor' },
       { name: 'Offices, clinics and stores', text: 'Self-leveling solid color: a clean look and simple maintenance.', image: IMG.solid, alt: 'Self-leveling epoxy floor for offices and clinics', href: '/guias/epoxy-floors-for-businesses' },
       { name: 'Gyms and parking areas', text: 'Non-slip textured flakes that hide daily wear.', image: IMG.flakes, alt: 'Flake epoxy floor for parking areas and gyms' },

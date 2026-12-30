@@ -53,7 +53,7 @@ function OptionBody({ option, isLink }: { option: LandingOption; isLink: boolean
 }
 
 export function LandingOptions({ options, locale }: Pick<LandingCopy, 'options'> & { locale: LandingLocale }) {
-  const layout = 'group flex gap-4 sm:flex-col sm:gap-4';
+  const layout = 'group flex items-start gap-4 sm:flex-col sm:items-stretch';
   // Four items read better in two columns; six or eight fill three or four.
   const columns = options.items.length === 6 ? 'lg:grid-cols-3' : options.items.length === 4 ? 'lg:grid-cols-2' : 'lg:grid-cols-4';
 

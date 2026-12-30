@@ -6,6 +6,7 @@ import type { Database } from "@/shared/types/database";
 import { createBrowserSupabaseClient } from "@/shared/supabase/client";
 
 import { useInView } from "react-intersection-observer";
+import { DUPLICATE_NAMES_FILTER } from '@/shared/seo/duplicateProducts';
 
 type Product = Database["products"];
 
@@ -37,6 +38,7 @@ export default function RelatedProductsClient({
         .from("products")
         .select("id, name, name_es, name_en, colon_price, dolar_price, media, category_id, discount_percentage")
         .eq("is_active", true)
+        .not("name", "in", DUPLICATE_NAMES_FILTER)
         .order("created_at", { ascending: false })
         .limit(limit);
 

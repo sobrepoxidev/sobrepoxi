@@ -255,7 +255,7 @@ const WEB_V2 = 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/publi
 
 const SERVICES_ES = [
   { icon: Home, title: 'Pisos epóxicos para casas', desc: 'Sala, cocina, baño, terraza y cochera en una sola superficie sin juntas.', href: '/pisos-epoxicos-residenciales', img: `${WEB_V2}/luxury-floor.webp`, tag: 'Residencial' },
-  { icon: Sparkles, title: 'Pisos epóxicos decorativos', desc: 'Metálicos, efecto mármol, sparkle, escamas y 3D, con el color que elijás.', href: '/pisos-epoxicos-decorativos', img: `${WEB_V2}/pisob1.webp`, tag: 'Diseño' },
+  { icon: Sparkles, title: 'Pisos epóxicos decorativos', desc: 'Metálicos, efecto mármol, sparkle, escamas y 3D, en los colores de tu proyecto.', href: '/pisos-epoxicos-decorativos', img: `${WEB_V2}/pisob1.webp`, tag: 'Diseño' },
   { icon: Gem, title: 'Pisos epóxicos premium', desc: 'Para residencias de alta gama, hoteles y showrooms, con muestra previa.', href: '/pisos-epoxicos-premium', img: `${WEB_V2}/pisog1.webp`, tag: 'Exclusivo' },
   { icon: Factory, title: 'Pisos epóxicos industriales', desc: 'Bodegas, plantas, talleres y comercios. Por etapas, sin detener la operación.', href: '/industrial-epoxy-flooring', img: `${WEB_V2}/industrial-floor.webp`, tag: 'Industrial' },
   { icon: TreePine, title: 'Mesas de resina y madera', desc: 'Mesas río, comedores y mesas de centro hechas a tu medida.', href: '/mesas-de-resina-epoxica', img: `${WEB_V2}/muebles-banner.webp`, tag: 'Mesas río' },
@@ -290,6 +290,26 @@ function ServicesSection({ locale }: { locale: string }) {
           </h2>
           <div className="mt-4 w-16 h-1 bg-gold-gradient mx-auto rounded-full" />
         </div>
+
+        {/* The installation page brings most of the organic clicks: it keeps a
+            visible link of its own, above the cards by type. */}
+        <Link
+          href="/epoxy-floors"
+          className="group mb-4 flex min-h-20 flex-col justify-between gap-3 rounded-2xl border border-amber-500/30 bg-gradient-to-r from-[#1f1a10] to-[#1a1a1a] p-5 transition-colors hover:border-amber-400 sm:mb-6 sm:flex-row sm:items-center sm:p-6"
+        >
+          <span>
+            <span className="block text-lg font-bold text-white sm:text-xl">
+              {locale === 'es' ? 'Instalación de pisos epóxicos en Costa Rica' : 'Epoxy floor installation in Costa Rica'}
+            </span>
+            <span className="mt-1 block text-sm text-gray-400">
+              {locale === 'es' ? 'Precio por m², tipos, proceso y preguntas frecuentes.' : 'Price per m², types, process and frequently asked questions.'}
+            </span>
+          </span>
+          <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-amber-400">
+            {locale === 'es' ? 'Ver el servicio' : 'See the service'}
+            <ChevronRight aria-hidden className="h-4 w-4" />
+          </span>
+        </Link>
 
         {/* Services grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
