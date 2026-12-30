@@ -1,5 +1,6 @@
 // src/app/[locale]/layout.tsx
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { routing } from "@/shared/i18n/routing";
 import {
@@ -49,8 +50,8 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) {
-    // 404 si locale no existe
-    throw new Error("Invalid locale");
+    // The middleware skips paths with a dot, so /foo.txt lands here as a locale.
+    notFound();
   }
 
   return (

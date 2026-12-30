@@ -86,6 +86,8 @@ Se camina a las 24 horas, uso completo entre 5 y 7 días, y el carro entra a los
 
 Publicado en sobrepoxi.com el 2026-12-30 (antes corría `14d5d7d`). Auditoría contra el sitio en vivo: 143 páginas en el mapa del sitio, 0 problemas, 0 enlaces rotos, sin desborde horizontal ni imágenes rotas en celular y escritorio. También se corrigió el encabezado de la portada, que se salía de la pantalla a 1024 px de ancho.
 
+Las direcciones inventadas con punto (`/foo.txt`, `/wp-login.php`) respondían 200 con los datos de la portada e «index, follow»; ahora dan 404 por una regla `afterFiles` en `next.config.ts`. Era la causa del error «Invalid locale» del registro del servidor (más de 1.500 veces).
+
 Pedidos a Google el 2026-12-30 (Search Console, cuenta dueña de la propiedad):
 
 - Mapa del sitio reenviado: leído el mismo día, «Correcto», pasó de 138 a 143 páginas.

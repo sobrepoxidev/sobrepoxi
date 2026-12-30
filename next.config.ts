@@ -111,6 +111,17 @@ const nextConfig: NextConfig = {
     ];
   },
 
+  async rewrites() {
+    return {
+      beforeFiles: [],
+      // The i18n middleware skips paths with a dot, so /foo.txt matched [locale]
+      // and answered 200 with the home page metadata. afterFiles runs once public
+      // files and static routes (robots.txt, sitemap.xml) had their chance.
+      afterFiles: [{ source: '/:file([^/]*\\.[^/]*)', destination: '/api/missing-file' }],
+      fallback: [],
+    };
+  },
+
   async headers() {
     return [
       {
