@@ -1,7 +1,7 @@
 {
   "meta": {
     "batch": "piezas-taller-2026-12",
-    "source": "Fotos y videos que Mauricio mandó por WhatsApp el 10 oct, 5 nov y 17 nov de 2026. Son piezas reales del taller.",
+    "source": "Fotos y videos que Mauricio mandó por WhatsApp entre el 10 oct y el 17 nov de 2026. Son piezas reales del taller. Originales en ../sobrepoxi-contenido/{taller,mesa-playa}.",
     "retouch": "Retoque de nitidez, luz y fondo. La pieza no se modifica: cada foto se comparó con su original.",
     "currency_note": "Precios en 0: muebles sin precio público, se cotizan por WhatsApp"
   },
@@ -12,7 +12,15 @@
       "name_es": "Mesa Cascada",
       "name_en": "Waterfall Table",
       "category_id": 2,
-      "tags": ["a-pedido", "a-la-medida", "mesa-de-tablon", "madera-maciza", "borde-natural", "resina-azul", "hecho-en-costa-rica"],
+      "tags": [
+        "a-pedido",
+        "a-la-medida",
+        "mesa-de-tablon",
+        "madera-maciza",
+        "borde-natural",
+        "resina-azul",
+        "hecho-en-costa-rica"
+      ],
       "specifications": {
         "Madera": "Un solo tablón macizo de borde natural",
         "Resina": "Azul profundo con espuma blanca y destellos turquesa",
@@ -22,15 +30,42 @@
       "description_es": "Mesa de madera maciza y resina epóxica hecha en nuestro taller con un solo tablón de borde natural. El hueco que traía la madera se volvió una cascada: la espuma blanca baja entre corteza y piedras y cae en una poza azul profundo, con un cangrejo en la orilla. En la otra punta hay una caleta de arena con una pocita turquesa y un alacrán encapsulado. Las fotos y el video muestran la pieza en el taller, desde el tablón recién cepillado hasta la resina. Cada tablón trae su propia forma, así que esta mesa no se repite: hacemos la suya con la madera, la medida y el paisaje que usted escoja. Escríbanos por WhatsApp y se la cotizamos.",
       "description_en": "Solid wood and epoxy resin table made in our workshop from a single live edge slab. The natural hollow in the wood became a waterfall: white foam runs down between bark and stones into a deep blue pool, with a crab on its edge. At the other end there is a sand cove with a small turquoise pool and an embedded scorpion. The photos and video show the piece in the workshop, from the freshly planed slab to the resin. Every slab has its own shape, so this table cannot be repeated: we make yours with the wood, size and landscape you choose. Message us on WhatsApp for a quote.",
       "media": [
-        { "file": "01-heroe.webp", "caption": "Mesa Cascada de punta a punta" },
-        { "file": "02-cascada.webp", "caption": "Cascada de espuma y poza de resina azul" },
-        { "file": "03-cangrejo.webp", "caption": "Cangrejo y corteza en la orilla de la poza" },
-        { "file": "04-caleta.webp", "caption": "Caleta de arena con pocita turquesa" },
-        { "file": "05-alacran.webp", "caption": "Alacrán encapsulado en resina" },
-        { "file": "06-veta.webp", "caption": "Veta de la madera y borde natural" },
-        { "file": "07-molde.webp", "caption": "El tablón en el molde, antes de la resina" },
-        { "file": "08-tablon.webp", "caption": "El tablón recién cepillado" },
-        { "file": "proceso.mp4", "caption": "Video: del tablón a la mesa" }
+        {
+          "file": "01-heroe.webp",
+          "caption": "Mesa Cascada de punta a punta"
+        },
+        {
+          "file": "02-cascada.webp",
+          "caption": "Cascada de espuma y poza de resina azul"
+        },
+        {
+          "file": "03-cangrejo.webp",
+          "caption": "Cangrejo y corteza en la orilla de la poza"
+        },
+        {
+          "file": "04-caleta.webp",
+          "caption": "Caleta de arena con pocita turquesa"
+        },
+        {
+          "file": "05-alacran.webp",
+          "caption": "Alacrán encapsulado en resina"
+        },
+        {
+          "file": "06-veta.webp",
+          "caption": "Veta de la madera y borde natural"
+        },
+        {
+          "file": "07-molde.webp",
+          "caption": "El tablón en el molde, antes de la resina"
+        },
+        {
+          "file": "08-tablon.webp",
+          "caption": "El tablón recién cepillado"
+        },
+        {
+          "file": "proceso.mp4",
+          "caption": "Video: del tablón a la mesa"
+        }
       ]
     },
     {
@@ -39,24 +74,54 @@
       "name_es": "Mesa Playa",
       "name_en": "Beach Table",
       "category_id": 1,
-      "tags": ["a-pedido", "a-la-medida", "mesa-playa", "resina-turquesa", "arena-y-conchas", "hecho-en-costa-rica"],
+      "tags": [
+        "a-pedido",
+        "a-la-medida",
+        "mesa-playa",
+        "resina-turquesa",
+        "arena-y-conchas",
+        "hecho-en-costa-rica"
+      ],
       "specifications": {
+        "Medida": "2 × 1 m (la pieza de las fotos)",
         "Resina": "Azul profundo, turquesa y verde con olas de espuma blanca",
-        "Detalles": "Arena, caracoles, ramitas y estrella de mar",
-        "Forma": "Esquinas redondeadas",
+        "Detalles": "Arena, conchas, caracoles, ramitas y estrella de mar encapsulados",
+        "Forma": "Rectangular con esquinas redondeadas",
         "Fabricación": "A la medida"
       },
-      "description_es": "Mesa de resina epóxica que parece una playa vista desde el aire. El mar pasa de azul profundo a turquesa, dos líneas de olas rompen en espuma blanca y la orilla es de arena, con caracoles, ramitas y una estrella de mar anaranjada. Tiene esquinas redondeadas y acabado de brillo alto. Las fotos y el video muestran la pieza en nuestro taller. Hacemos la suya a la medida, con los colores del mar y los detalles que usted quiera guardar en ella. Escríbanos por WhatsApp y se la cotizamos.",
-      "description_en": "Epoxy resin table that looks like a beach seen from the air. The sea goes from deep blue to turquoise, two lines of waves break into white foam and the shore is made of sand, with shells, twigs and an orange starfish. It has rounded corners and a high gloss finish. The photos and video show the piece in our workshop. We make yours to measure, with the sea colors and the keepsakes you want to preserve in it. Message us on WhatsApp for a quote.",
+      "description_es": "Mesa de resina epóxica de 2 × 1 m que parece una playa vista desde el aire. El mar pasa de azul profundo a turquesa, dos líneas de olas rompen en espuma blanca y la orilla es de arena real, con conchas, caracoles, ramitas y una estrella de mar anaranjada. En una esquina asoma una islita. Las fotos y el video muestran la pieza en nuestro taller. Hacemos la suya a la medida, con los colores del mar y los recuerdos que usted quiera guardar en ella. Escríbanos por WhatsApp y se la cotizamos.",
+      "description_en": "A 2 × 1 m epoxy resin table that looks like a beach seen from the air. The sea goes from deep blue to turquoise, two lines of waves break into white foam and the shore is real sand, with shells, twigs and an orange starfish. A small island shows in one corner. The photos and video show the piece in our workshop. We make yours to measure, with the sea colors and the keepsakes you want to preserve in it. Message us on WhatsApp for a quote.",
       "media": [
-        { "file": "01-heroe.webp", "caption": "Mar, olas de espuma y orilla de arena" },
-        { "file": "02-orilla.webp", "caption": "La ola llegando a la arena" },
-        { "file": "03-estrella.webp", "caption": "Estrella de mar sobre la arena" },
-        { "file": "04-caracoles.webp", "caption": "Caracoles en la orilla" },
-        { "file": "05-esquina.webp", "caption": "Esquina redondeada y brillo de la resina" },
-        { "file": "06-arena.webp", "caption": "Detalle de arena, ramitas y conchas" },
-        { "file": "recorrido.mp4", "caption": "Video: recorrido por la mesa" }
-      ]
+        {
+          "file": "01-heroe.webp",
+          "caption": "La Mesa Playa completa, de 2 × 1 m"
+        },
+        {
+          "file": "02-isla.webp",
+          "caption": "Esquina redondeada con islita de arena"
+        },
+        {
+          "file": "03-estrella.webp",
+          "caption": "Estrella de mar encapsulada en la resina"
+        },
+        {
+          "file": "04-conchas.webp",
+          "caption": "Conchas, caracoles y algas en la orilla"
+        },
+        {
+          "file": "05-olas.webp",
+          "caption": "Olas de espuma llegando a la arena"
+        },
+        {
+          "file": "06-ramitas.webp",
+          "caption": "Detalle de arena, ramitas y conchas"
+        },
+        {
+          "file": "reel.mp4",
+          "caption": "Video: de la arena al mar"
+        }
+      ],
+      "media_version": "v2"
     }
   ]
 }

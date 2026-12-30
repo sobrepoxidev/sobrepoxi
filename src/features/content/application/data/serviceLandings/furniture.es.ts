@@ -81,10 +81,10 @@ export const tablesEs: LandingCopy = {
         href: '/product/waterfall-cove-slab-table',
       },
       {
-        tag: 'Arena y caracoles',
+        tag: 'Arena y conchas reales',
         name: 'Mesa Playa',
-        text: 'Mar azul profundo que pasa a turquesa, olas de espuma y una orilla de arena con caracoles, ramitas y una estrella de mar.',
-        photo: { src: IMG.beachTable, alt: 'Mesa de resina epóxica tipo playa con olas de espuma blanca y orilla de arena' },
+        text: '2 × 1 m. Mar azul profundo que pasa a turquesa, olas de espuma y una orilla de arena real con conchas y una estrella de mar.',
+        photo: { src: IMG.beachTable, alt: 'Mesa de resina epóxica tipo playa con olas de espuma blanca, orilla de arena y una islita' },
         href: '/product/beach-shore-resin-table',
       },
     ],

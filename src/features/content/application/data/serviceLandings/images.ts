@@ -1,6 +1,6 @@
 const STORAGE = 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products';
 const MADE_TO_ORDER = (slug: string) => `${STORAGE}/a-pedido/${slug}/v2/01-heroe.webp`;
-const WORKSHOP = (slug: string) => `${STORAGE}/taller/${slug}/v1/01-heroe.webp`;
+const WORKSHOP = `${STORAGE}/taller`;
 
 /** Photos used by the service landings, shared by both locales. */
 export const LANDING_IMAGES = {
@@ -38,6 +38,6 @@ export const LANDING_IMAGES = {
   vanity: MADE_TO_ORDER('river-bathroom-vanity-top'),
   bench: MADE_TO_ORDER('mangrove-river-bench'),
   shelves: MADE_TO_ORDER('river-reef-floating-shelves'),
-  waterfallTable: WORKSHOP('waterfall-cove-slab-table'),
-  beachTable: WORKSHOP('beach-shore-resin-table'),
+  waterfallTable: `${WORKSHOP}/waterfall-cove-slab-table/v1/01-heroe.webp`,
+  beachTable: `${WORKSHOP}/beach-shore-resin-table/v2/02-isla.webp`,
 } as const;

@@ -58,7 +58,20 @@ Antes de crear otra URL, revisar que su búsqueda no tenga ya dueña en esta tab
 
 El [Decreto 25700-MINAE](https://chmcostarica.go.cr/sites/default/files/Veda_Aprovechamiento_Arboles.pdf) (La Gaceta 11, 16 de enero de 1997) declara en veda total el aprovechamiento de 18 especies, entre ellas **cristóbal**, **laurel negro**, caoba, cedro real y bálsamo. Las páginas y guías ya no ofrecen cristóbal ni ronrón (este no está en la lista del decreto; se quitó por precaución). No publicar especies de esa lista sin respaldo del origen de la madera.
 
-**Pendiente:** dos fichas todavía las nombran porque el texto vive en la base de datos: `sunset-reef-console-table` (cristóbal) y `arenal-lava-desk` (laurel negro). Cambiarlas requiere la aprobación del dueño.
+Las dos fichas que las nombraban (`sunset-reef-console-table` y `arenal-lava-desk`) se corrigieron en la base de datos y en `scripts/catalog/a-pedido.json` el 2026-12-30, con permiso del dueño: ahora describen el tono de la madera y aclaran que la especie se escoge al cotizar.
+
+## Piezas reales del taller
+
+Dos mesas que Mauricio mandó por WhatsApp entre octubre y noviembre de 2026, cargadas el 2026-12-30 con `scripts/catalog/load-piezas-taller.mjs` (datos en `piezas-taller.json`, medios en `products/taller/<slug>/v1/`):
+
+| Pieza | Ficha | Qué muestra |
+|---|---|---|
+| Mesa Cascada | `/product/waterfall-cove-slab-table` (id 32) | Un solo tablón con cascada y poza azul, cangrejo, caleta de arena y alacrán; 8 fotos y video del proceso |
+| Mesa Playa | `/product/beach-shore-resin-table` (id 33) | 2 × 1 m; mar, olas de espuma, orilla de arena real con conchas y estrella de mar; 6 fotos y reel |
+
+Salen también en `/mesas-de-resina-epoxica`, en «Dos mesas que salieron de nuestro taller». Las fotos se retocaron en nitidez, luz y fondo, y cada una se comparó con su original para que la pieza no cambiara. Se descartaron los retoques que inventaban algo (un borde de madera y vetas de mármol que no existen). Los originales están en `../sobrepoxi-contenido/taller` y `../sobrepoxi-contenido/mesa-playa`.
+
+**NO VERIFICADO:** medidas y especie de la madera de la Mesa Cascada; las fichas no las mencionan. La medida de la Mesa Playa sale de `mesa-playa/clasificacion.md` y del reel aprobado.
 
 ## Un solo plazo de curado
 
@@ -69,11 +82,22 @@ Se camina a las 24 horas, uso completo entre 5 y 7 días, y el carro entra a los
 - Si el decreto de veda tuvo cambios después de 1997.
 - Horario: los términos dicen lunes a viernes de 8 a 6 y sábados de 9 a 2; el resto del sitio, de 8 a 5 y de 8 a 12.
 
+## Publicación
+
+Publicado en sobrepoxi.com el 2026-12-30 (antes corría `14d5d7d`). Auditoría contra el sitio en vivo: 143 páginas en el mapa del sitio, 0 problemas, 0 enlaces rotos, sin desborde horizontal ni imágenes rotas en celular y escritorio. También se corrigió el encabezado de la portada, que se salía de la pantalla a 1024 px de ancho.
+
+Pedidos a Google el 2026-12-30 (Search Console, cuenta dueña de la propiedad):
+
+- Mapa del sitio reenviado: leído el mismo día, «Correcto», pasó de 138 a 143 páginas.
+- Indexación solicitada y aceptada para 11 páginas en español: industrial, residenciales, decorativos, premium, mesas, muebles, guía de porcelanato, portada, `/es/epoxy-floors`, Mesa Cascada y Mesa Playa.
+- El catálogo (`/es/products`) quedó fuera por el cupo diario; ya estaba indexado.
+- Antes del pedido, las cinco páginas de servicio nuevas o sin indexar y la guía figuraban como «Google no reconoce esta URL». El pedido no garantiza que Google las indexe ni en qué posición.
+
 ## Después de publicar
 
-1. En Search Console, pedir indexación de las seis páginas de servicio nuevas o rehechas y de la guía nueva.
-2. Revisar a los 14 días que `/es/industrial-epoxy-flooring` aparezca como indexada.
-3. A los 28 días comparar impresiones y clics por página desde Costa Rica, y `whatsapp_click` por `ref`.
+1. Pedir la indexación de `/es/products` cuando se renueve el cupo diario de Search Console.
+2. Revisar a los 14 días (13 de enero de 2027) que `/es/industrial-epoxy-flooring` aparezca como indexada.
+3. A los 28 días (27 de enero de 2027) comparar impresiones y clics por página desde Costa Rica, y `whatsapp_click` por `ref`.
 4. **Alerta:** si `/es/epoxy-floors` pierde más de una posición en «pisos epóxicos Costa Rica» durante dos semanas, revisar primero si alguna página nueva está compitiendo por esa búsqueda.
 
 ## Velocidad
@@ -83,6 +107,6 @@ Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen
 ## Lo que Google no resuelve solo
 
 - Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local.
-- Fotos y datos de trabajos reales (medidas, cantón, plazo) para una sección de proyectos.
+- Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas.
 - Un precio «desde» para mesas. Sin cifra, las búsquedas de precio se pierden contra quien sí la publica.
 - Instagram, Pinterest y Marketplace para muebles: la búsqueda de mesas de resina en Google es pequeña.

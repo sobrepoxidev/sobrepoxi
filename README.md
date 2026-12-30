@@ -25,6 +25,13 @@ bash scripts/deploy/vps.sh   # publica el commit actual (HEAD)
 
 Cada publicación queda en `/opt/sobrepoxi/releases/<commit>`; volver atrás es apuntar `/opt/sobrepoxi/current` a la anterior y recargar PM2.
 
+## Catálogo
+
+Los productos viven en Supabase (tabla `products`). Se cargan con scripts que por defecto solo ensayan; con `--apply` escriben:
+
+- `scripts/catalog/load-a-pedido.mjs`: modelos para encargar.
+- `scripts/catalog/load-piezas-taller.mjs <carpeta-de-medios>`: piezas reales del taller.
+
 ## Medición
 
 - Visitas y clics a WhatsApp: Umami en `stats.bryamlopez.com` (`ssh ticacode1`).

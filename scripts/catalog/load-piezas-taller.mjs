@@ -1,6 +1,6 @@
 // Carga idempotente de piezas reales del taller (scripts/catalog/piezas-taller.json).
 // Por defecto DRY-RUN: valida el JSON y los archivos y no escribe nada.
-// Con --apply sube fotos y videos a products/taller/<slug>/v1/, crea o actualiza el
+// Con --apply sube fotos y videos a products/taller/<slug>/<media_version>/, crea o actualiza el
 // producto por `name` y crea su inventory en 0.
 //
 // Uso:
@@ -16,7 +16,6 @@ import { fileURLToPath } from 'node:url';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const APPLY = process.argv.includes('--apply');
 const MEDIA_ROOT = process.argv.slice(2).find((arg) => !arg.startsWith('--'));
-const VERSION = 'v1';
 const CONTENT_TYPES = { webp: 'image/webp', mp4: 'video/mp4' };
 
 if (!MEDIA_ROOT) throw new Error('falta la carpeta de medios');
@@ -58,7 +57,7 @@ for (const p of products) {
   const media = [];
   for (const m of p.media) {
     const ext = m.file.split('.').pop();
-    const path = `taller/${p.name}/${VERSION}/${m.file}`;
+    const path = `taller/${p.name}/${p.media_version ?? 'v1'}/${m.file}`;
     unwrap(
       await supabase.storage
         .from('products')

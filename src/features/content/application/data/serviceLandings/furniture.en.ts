@@ -81,10 +81,10 @@ export const tablesEn: LandingCopy = {
         href: '/product/waterfall-cove-slab-table',
       },
       {
-        tag: 'Sand and shells',
+        tag: 'Real sand and shells',
         name: 'Beach Table',
-        text: 'Deep blue sea fading into turquoise, foam waves and a sand shore with shells, twigs and a starfish.',
-        photo: { src: IMG.beachTable, alt: 'Beach-style epoxy resin table with white foam waves and a sand shore' },
+        text: '2 × 1 m. Deep blue sea fading into turquoise, foam waves and a real sand shore with shells and a starfish.',
+        photo: { src: IMG.beachTable, alt: 'Beach-style epoxy resin table with white foam waves, a sand shore and a small island' },
         href: '/product/beach-shore-resin-table',
       },
     ],
