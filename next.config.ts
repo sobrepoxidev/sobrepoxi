@@ -1,8 +1,27 @@
 // next.config.ts
 import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
+import { DUPLICATE_PRODUCTS } from './src/shared/seo/duplicateProducts';
 
 const withNextIntl = createNextIntlPlugin('./src/shared/i18n/request.tsx');
+
+const GUIDE_SLUG_PAIRS: [es: string, en: string][] = [
+  ['pisos-epoxicos-para-cocheras', 'epoxy-flooring-garages'],
+  ['pisos-epoxicos-modernos-para-interiores', 'modern-epoxy-floors-interiors'],
+  ['tipos-de-resina-epoxica', 'types-of-epoxy-resin'],
+  ['mantenimiento-pisos-epoxicos', 'epoxy-floor-maintenance'],
+  ['disenos-pisos-epoxicos-tendencias', 'epoxy-floor-design-trends'],
+  ['muebles-resina-epoxica-guia', 'epoxy-resin-furniture-guide'],
+  ['pisos-epoxicos-para-negocios', 'epoxy-floors-for-businesses'],
+];
+
+const SPANISH_ONLY_GUIDES: Record<string, string> = {
+  'precios-pisos-epoxicos-costa-rica': 'resina-epoxica-para-pisos',
+  'costo-piso-epoxico-metro-cuadrado': 'resina-epoxica-para-pisos',
+  'cuanto-cuesta-piso-epoxico-cochera': 'resina-epoxica-para-pisos',
+  'piso-epoxico-vs-porcelanato': 'pisos-epoxicos-residenciales',
+  'precio-mesa-resina-epoxica': 'mesas-de-resina-epoxica',
+};
 
 /**
  * Complete Next.js configuration.
@@ -56,6 +75,42 @@ const nextConfig: NextConfig = {
         destination: '/:locale',
         permanent: true,
       },
+      // Retired guide that still gets impressions: its intent lives in the
+      // industrial landing.
+      {
+        source: '/:locale(es|en)/guias/pisos-epoxicos-industriales-bodegas',
+        destination: '/:locale/industrial-epoxy-flooring',
+        permanent: true,
+      },
+      {
+        source: '/es/guias/pisos-epoxicos-costa-rica',
+        destination: '/es/epoxy-floors',
+        permanent: true,
+      },
+      // Misspelled price-guide URLs seen in Search Console.
+      ...['precios-epoxicos-costa-rica', 'precios-pisos-epoxicos-costarica', 'precios-pisos-pisos-epoxicos-costa-rica'].map((slug) => ({
+        source: `/es/guias/${slug}`,
+        destination: '/es/guias/precios-pisos-epoxicos-costa-rica',
+        permanent: true,
+      })),
+      // Guides whose slug changes with the language: the language switcher
+      // keeps the slug, so the crossed URL must land on its translation.
+      ...GUIDE_SLUG_PAIRS.flatMap(([es, en]) => [
+        { source: `/en/guias/${es}`, destination: `/en/guias/${en}`, permanent: true },
+        { source: `/es/guias/${en}`, destination: `/es/guias/${es}`, permanent: true },
+      ]),
+      // Guides that only exist in Spanish go to the matching English landing.
+      ...Object.entries(SPANISH_ONLY_GUIDES).map(([slug, landing]) => ({
+        source: `/en/guias/${slug}`,
+        destination: `/en/${landing}`,
+        permanent: true,
+      })),
+      // Duplicate product records (same photos and text) consolidate in one URL.
+      ...Object.entries(DUPLICATE_PRODUCTS).map(([duplicate, original]) => ({
+        source: `/:locale(es|en)/product/${duplicate}`,
+        destination: `/:locale/product/${original}`,
+        permanent: true,
+      })),
       // Bare /products without locale — redirect to default locale
       {
         source: '/products',

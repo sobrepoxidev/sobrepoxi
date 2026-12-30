@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { buildMetadata, SEO_CONFIG } from '@/shared/seo/seoConfig'
 import { JsonLd } from '@/shared/seo/JsonLd'
 import { ProductDetail } from '@/features/products'
 import { getProductByName, getProductRating } from '../../application/product-by-name'
+import { getProductHub, getProductKind, isFloorProduct } from '../../application/product-seo'
 
 type tParams = Promise<{ id: string; locale: string }>
 
@@ -22,10 +24,6 @@ function plainText(html: string | null | undefined, max = 158): string {
   return text.length > max ? `${text.slice(0, max - 1).trimEnd()}…` : text
 }
 
-function isFloor(name: string | null | undefined): boolean {
-  return /floor|piso/i.test(name ?? '')
-}
-
 export async function generateMetadata({ params }: { params: tParams }): Promise<Metadata> {
   const { locale: rawLocale, id } = await params
   const locale = rawLocale === 'es' ? 'es' : 'en'
@@ -42,15 +40,17 @@ export async function generateMetadata({ params }: { params: tParams }): Promise
   }
 
   const displayName = (locale === 'es' ? product.name_es : product.name_en) ?? product.name ?? ''
-  const floor = isFloor(product.name) || isFloor(displayName)
-  const title =
+  const floor = isFloorProduct(product.name, displayName)
+  const kind = floor ? null : getProductKind(product.tags, locale)
+  const defaultTitle =
     locale === 'es'
       ? `${displayName} · ${floor ? 'Piso epóxico en Costa Rica' : 'Resina epóxica Costa Rica'}`
       : `${displayName} · ${floor ? 'Epoxy floor in Costa Rica' : 'Epoxy resin Costa Rica'}`
+  const title = kind ? `${displayName}: ${kind} ${locale === 'es' ? 'en' : 'in'} Costa Rica` : defaultTitle
   const fallbackDescription =
     locale === 'es'
-      ? `${displayName}: ${floor ? 'piso epóxico' : 'pieza en resina epóxica'} instalado por SobrePoxi en Costa Rica. Muestras, visita técnica y cotización por WhatsApp.`
-      : `${displayName}: ${floor ? 'epoxy floor' : 'epoxy resin piece'} by SobrePoxi in Costa Rica. Samples, site visit and quote on WhatsApp.`
+      ? `${displayName}: ${floor ? 'piso epóxico instalado' : 'pieza en resina epóxica fabricada a la medida'} por SobrePoxi en Costa Rica. Muestras, visita técnica y cotización por WhatsApp.`
+      : `${displayName}: ${floor ? 'epoxy floor installed' : 'custom-made epoxy resin piece'} by SobrePoxi in Costa Rica. Samples, site visit and quote on WhatsApp.`
   const description =
     plainText(locale === 'es' ? product.description_es ?? product.description : product.description_en ?? product.description) ||
     fallbackDescription
@@ -76,10 +76,29 @@ export default async function ProductPage({ params }: { params: tParams }) {
   const url = `${SEO_CONFIG.siteUrl}/${locale}/product/${id}`
   const images = (product?.media ?? []).filter((m) => m.type === 'image').map((m) => m.url)
   const price = product?.dolar_price && product.dolar_price > 0 ? product.dolar_price : null
+  const hub = product
+    ? getProductHub({ isFloor: isFloorProduct(product.name, displayName), tags: product.tags })
+    : null
+  const hubLabel = hub?.label[isEs ? 'es' : 'en'] ?? ''
+  // Breadcrumb names the page itself, so the call-to-action verb is dropped.
+  const hubName = hubLabel.replace(/^(Ver|See)\s+(.)/, (_match, _verb, first: string) => first.toUpperCase())
 
   return (
     <div className="bg-[#121212]">
       <ProductDetail name={name} locale={locale} initialProduct={product} />
+      {hub && (
+        <nav
+          aria-label={isEs ? 'Páginas relacionadas' : 'Related pages'}
+          className="mx-auto flex max-w-[1500px] flex-wrap gap-x-6 border-t border-white/10 px-4 py-4 text-sm text-gray-400"
+        >
+          <Link href={`/${locale}${hub.href}`} className="inline-flex min-h-11 items-center text-amber-400 hover:text-amber-300">
+            {hubLabel}
+          </Link>
+          <Link href={`/${locale}/products`} className="inline-flex min-h-11 items-center text-amber-400 hover:text-amber-300">
+            {isEs ? 'Ver todos los productos' : 'See all products'}
+          </Link>
+        </nav>
+      )}
       {product && (
         <>
           {/* Google rejects Product markup without offers or ratings, so it is
@@ -128,7 +147,8 @@ export default async function ProductPage({ params }: { params: tParams }) {
               itemListElement: [
                 { '@type': 'ListItem', position: 1, name: isEs ? 'Inicio' : 'Home', item: `${SEO_CONFIG.siteUrl}/${locale}` },
                 { '@type': 'ListItem', position: 2, name: isEs ? 'Productos' : 'Products', item: `${SEO_CONFIG.siteUrl}/${locale}/products` },
-                { '@type': 'ListItem', position: 3, name: displayName, item: url },
+                { '@type': 'ListItem', position: 3, name: hubName, item: `${SEO_CONFIG.siteUrl}/${locale}${hub?.href}` },
+                { '@type': 'ListItem', position: 4, name: displayName, item: url },
               ],
             }}
           />

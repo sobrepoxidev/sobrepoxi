@@ -4,7 +4,7 @@ import { buildWhatsAppUrl } from '@/shared/contact/whatsapp';
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { Link } from '@/shared/i18n/navigation';
-import { Star, ShoppingCart, Check, Heart } from 'lucide-react';
+import { ShoppingCart, Check, Heart } from 'lucide-react';
 import { useCart } from '@/features/cart';
 import { Database } from '@/shared/types/database';
 import { createBrowserSupabaseClient } from '@/shared/supabase/client';
@@ -123,7 +123,7 @@ export default function ProductCard({ product }: { product: Product }) {
       <Link href={`/product/${product.name}`} className="block aspect-square relative overflow-hidden bg-[#121212]">
         <Image
           src={mainImageUrl}
-          alt={product.name || ''}
+          alt={(locale === 'es' ? product.name_es : product.name_en) || product.name || ''}
           fill
           className={`object-cover transition-transform duration-500 ${isHovered ? 'scale-110' : 'scale-100'}`}
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
@@ -139,14 +139,6 @@ export default function ProductCard({ product }: { product: Product }) {
         >
           {locale === 'es' ? product.name_es : product.name_en}
         </Link>
-
-        {/* Rating */}
-        <div className="flex items-center gap-0.5 mb-3">
-          {Array.from({ length: 5 }).map((_, i) => (
-            <Star key={i} className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-          ))}
-          <span className="text-xs text-gray-500 ml-1">(5.0)</span>
-        </div>
 
         {/* Price & Inventory */}
         <div className="mt-auto">

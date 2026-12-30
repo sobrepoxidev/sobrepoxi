@@ -28,7 +28,7 @@ const COPY = {
   es: {
     title: 'Resina epóxica para pisos en Costa Rica: precios y calculadora',
     description:
-      'Resina epóxica para pisos en Costa Rica: precio orientativo ₡75.000 – ₡96.100 por m² instalado (piso de 5 mm, según el acabado, IVA incluido). Cotizá por WhatsApp con los metros y el espacio: el total exacto lo confirma la visita técnica. Porcelanato y granito líquido.',
+      'Resina epóxica para pisos en Costa Rica: ₡75.000 – ₡96.100 por m² instalado, IVA incluido. Calculadora, acabados, porcelanato y granito líquido.',
     crumbs: ['Inicio', 'Pisos epóxicos', 'Resina epóxica para pisos'],
     eyebrow: 'Costa Rica · Residencial, comercial e industrial',
     h1a: 'Resina epóxica',
@@ -89,7 +89,7 @@ const COPY = {
   en: {
     title: 'Epoxy resin flooring in Costa Rica: prices and calculator',
     description:
-      'Epoxy resin floors in Costa Rica: guide price ₡75,000 – ₡96,100 per m² installed (5 mm floor, depending on finish, VAT included). Send us the area and the space on WhatsApp: the exact total is confirmed at the site visit.',
+      'Epoxy resin floors in Costa Rica: ₡75,000 – ₡96,100 per m² installed, VAT included. Price calculator, finishes and answers. Quote on WhatsApp.',
     crumbs: ['Home', 'Epoxy floors', 'Epoxy resin flooring'],
     eyebrow: 'Costa Rica · Residential, commercial and industrial',
     h1a: 'Epoxy resin',
@@ -98,7 +98,7 @@ const COPY = {
     ctaCalc: 'Estimate my floor',
     ctaWa: 'Quote on WhatsApp',
     waMsg: 'Hello SobrePoxi, I would like a quote for an epoxy resin floor',
-    trust: [['Guide price', '₡75,000 – ₡96,100 per m² (VAT included)'], ['Free', 'site visit'], ['5 mm floor', 'installed']],
+    trust: [['Guide price', '₡75,000 – ₡96,100 per m² (VAT included)'], ['Site visit', 'across the country'], ['5 mm floor', 'installed']],
     calcEyebrow: 'Calculator',
     calcH2a: 'How much does',
     calcH2b: 'your floor cost?',

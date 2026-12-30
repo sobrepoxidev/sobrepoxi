@@ -29,6 +29,7 @@ import ReviewForm from './ReviewForm';
 import { formatUSD } from '@/shared/utils/formatCurrency';
 import { buildWhatsAppUrl } from '@/shared/contact/whatsapp';
 import { Database } from '@/shared/types/database';
+import { getProductSpecs, isFloorProduct } from '../../application/product-seo';
 
 type Product = Database['products'];
 type Category = Database['categories'];
@@ -292,6 +293,9 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
   const isVideo = currentMedia?.type === 'video';
   // Piezas a pedido (tag "a-pedido"): sin stock pero cotizables, nunca "Vendido".
   const isMadeToOrder = (product?.tags ?? []).includes('a-pedido');
+  // Pisos: servicio instalado, nunca "Vendido" ni con cantidad.
+  const isFloor = isFloorProduct(product.name, locale === 'es' ? product.name_es : product.name_en);
+  const specs = getProductSpecs(product.specifications, { isFloor, locale: locale === 'es' ? 'es' : 'en' });
 
   return (
     <div className="max-w-[1500px] mx-auto px-4 bg-[#121212]">
@@ -451,10 +455,18 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
               {inventory > 0 ? (
                 <span className="text-green-600 flex items-center">
                   <Check className="h-4 w-4 mr-1" />
-                  {inventory > 10 ? 'En stock' : inventory==1 ? 'Última unidad' : `Solo quedan ${inventory} unidades`}
+                  {inventory > 10
+                    ? (locale === 'es' ? 'En stock' : 'In stock')
+                    : inventory === 1
+                      ? (locale === 'es' ? 'Última unidad' : 'Last unit')
+                      : (locale === 'es' ? `Solo quedan ${inventory} unidades` : `Only ${inventory} left`)}
                 </span>
-              ) : isMadeToOrder ? (
-                <span className="inline-flex items-center rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-0.5 text-amber-400">{locale === 'es' ? 'Se fabrica a su medida' : 'Made to order'}</span>
+              ) : isFloor || isMadeToOrder ? (
+                <span className="inline-flex items-center rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-0.5 text-amber-400">
+                  {isFloor
+                    ? (locale === 'es' ? 'Se instala a su medida' : 'Installed to measure')
+                    : (locale === 'es' ? 'Se fabrica a su medida' : 'Made to order')}
+                </span>
               ) : (
                 <span className="text-red-600">{locale === 'es' ? 'Vendido' : 'Sold out'}</span>
               )}
@@ -481,6 +493,7 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
           {/* Acciones */}
           <div className="space-y-6 border-b border-[#b68b44] pb-6 mb-6">
             {/* Selector de cantidad */}
+            {!isFloor && (
             <div>
               <h2 className="text-sm font-medium mb-2 text-gray-200">{locale === 'es' ? 'Cantidad' : 'Quantity'}</h2>
               <div className="flex items-center space-x-2">
@@ -503,6 +516,7 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
                 </button>
               </div>
             </div>
+            )}
             
             {/* Botones de acción */}
             <div className="flex flex-col space-y-3">
@@ -527,7 +541,11 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
                    className="flex items-center bg-gold-gradient justify-center w-full px-4 py-2 text-sm sm:text-lg  text-black hover:text-[#303030] font-bold border border-[#b68b44] rounded-md hover:bg-gold-gradient-bright transition-colors"
                 >
                   
-                  {locale === 'es' ? 'Consultar disponibilidad' : 'Check availability'}
+                  {isFloor
+                    ? (locale === 'es' ? 'Cotizar este acabado' : 'Quote this finish')
+                    : isMadeToOrder
+                      ? (locale === 'es' ? 'Cotizar esta pieza' : 'Quote this piece')
+                      : (locale === 'es' ? 'Consultar disponibilidad' : 'Check availability')}
                   <svg className="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488" />
         </svg>
@@ -570,14 +588,14 @@ export default function ProductDetail({ name, locale, initialProduct = null }: {
           {/* Detalles adicionales */}
           <div className="space-y-6">
             {/* Especificaciones */}
-            {product.specifications && Object.keys(product.specifications).length > 0 && (
+            {specs.length > 0 && (
               <div>
                 <h2 className="text-lg font-semibold mb-3 text-gray-200">{locale === 'es' ? 'Especificaciones' : 'Specifications'}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-                  {Object.entries(product.specifications).map(([key, value]) => (
+                  {specs.map(([key, value]) => (
                     <div key={key} className="py-1 border-b border-gray-800">
                       <span className="text-gray-200 text-sm">{key}: </span>
-                      <span className="text-gray-200 font-medium text-sm">{String(value)}</span>
+                      <span className="text-gray-200 font-medium text-sm">{value}</span>
                     </div>
                   ))}
                 </div>

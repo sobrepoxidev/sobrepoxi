@@ -89,7 +89,8 @@ export default function NavbarClient({ locale, session: initialSession }: { loca
     { name: locale === 'es' ? 'Acerca de' : 'About', path: '/about' },
     { name: locale === 'es' ? 'Pisos Epóxicos' : 'Epoxy Floors', path: '/epoxy-floors' },
     { name: locale === 'es' ? 'Pisos Industriales' : 'Industrial Flooring', path: '/industrial-epoxy-flooring' },
-    { name: locale === 'es' ? 'Muebles de Lujo' : 'Luxury Furniture', path: '/luxury-furniture' },
+    { name: locale === 'es' ? 'Mesas de Resina' : 'Resin Tables', path: '/mesas-de-resina-epoxica' },
+    { name: locale === 'es' ? 'Muebles a la Medida' : 'Custom Furniture', path: '/luxury-furniture' },
     { name: locale === 'es' ? 'Guías' : 'Guides', path: '/guias' },
     // Store se trata de manera especial ahora, con categorías desplegables
   ]

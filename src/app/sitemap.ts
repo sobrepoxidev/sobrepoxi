@@ -13,6 +13,7 @@
 import type { MetadataRoute } from 'next'
 import slugify from 'slugify'
 import { getAllGuideSlugs, VIDEO_SLUGS, getVideoEntry, getVideoFileUrls } from '@/features/content'
+import { DUPLICATE_PRODUCTS } from '@/shared/seo/duplicateProducts'
 
 const SITE = 'https://sobrepoxi.com'
 
@@ -36,7 +37,7 @@ async function fetchActiveProducts(): Promise<{ slug: string; lastModified?: Dat
   if (!res.ok) return []
   const rows: { name: string | null; modified_at: string | null }[] = await res.json()
   return rows
-    .filter(({ name }) => Boolean(name))
+    .filter(({ name }) => name && !(name in DUPLICATE_PRODUCTS))
     .map(({ name, modified_at }) => ({
       slug: slugify(name as string, { lower: true, strict: true }),
       lastModified: modified_at ? new Date(modified_at) : undefined,
@@ -78,10 +79,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { base: 'contact', priority: 0.7, freq: 'monthly' as const },
     { base: 'privacy-policies', priority: 0.3, freq: 'yearly' as const },
     { base: 'conditions-service', priority: 0.3, freq: 'yearly' as const },
-    { base: 'luxury-furniture', priority: 0.8, freq: 'monthly' as const },
+    // Páginas de servicio: una por familia de búsqueda
+    { base: 'epoxy-floors', priority: 1.0, freq: 'monthly' as const },
+    { base: 'industrial-epoxy-flooring', priority: 0.9, freq: 'monthly' as const },
+    { base: 'pisos-epoxicos-residenciales', priority: 0.9, freq: 'monthly' as const },
+    { base: 'pisos-epoxicos-decorativos', priority: 0.9, freq: 'monthly' as const },
+    { base: 'pisos-epoxicos-premium', priority: 0.9, freq: 'monthly' as const },
     { base: 'resina-epoxica-para-pisos', priority: 0.9, freq: 'monthly' as const },
-    { base: 'epoxy-floors', priority: 0.8, freq: 'monthly' as const },
-    { base: 'industrial-epoxy-flooring', priority: 0.8, freq: 'monthly' as const },
+    { base: 'mesas-de-resina-epoxica', priority: 0.9, freq: 'monthly' as const },
+    { base: 'luxury-furniture', priority: 0.9, freq: 'monthly' as const },
     // Páginas de servicio local (SEO geográfico)
     { base: 'pisos-epoxicos-san-jose', priority: 0.9, freq: 'monthly' as const },
     { base: 'pisos-epoxicos-cartago', priority: 0.8, freq: 'monthly' as const },

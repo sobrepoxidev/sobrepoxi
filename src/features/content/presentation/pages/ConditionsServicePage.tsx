@@ -333,8 +333,8 @@ export default async function TerminosCondicionesPage({ params }: { params: tPar
             </p>
             <ul className="space-y-3 pl-5 list-disc text-gray-300 mb-6">
               <li>{locale === "es" ? "Si alguna disposición es inválida, el resto permanece en vigor" : "If any provision is invalid, the rest remains in force"}</li>
-              <li>{locale === "es" ? "Estos términos se rigen por las leyes de Colombia" : "These terms are governed by the laws of Colombia"}</li>
-              <li>{locale === "es" ? "Cualquier disputa será resuelta en los tribunales competentes de Bogotá, Colombia" : "Any dispute will be resolved in the competent courts of Bogotá, Colombia"}</li>
+              <li>{locale === "es" ? "Estos términos se rigen por las leyes de Costa Rica" : "These terms are governed by the laws of Costa Rica"}</li>
+              <li>{locale === "es" ? "Cualquier disputa será resuelta en los tribunales competentes de San José, Costa Rica" : "Any dispute will be resolved in the competent courts of San José, Costa Rica"}</li>
               <li>{locale === "es" ? "Los contratos específicos de proyecto complementan estos términos generales" : "Specific project contracts complement these general terms"}</li>
             </ul>
             <p className="text-gray-300">
@@ -357,9 +357,9 @@ export default async function TerminosCondicionesPage({ params }: { params: tPar
               <ul className="space-y-3 text-gray-300">
                 <li><span className="font-medium">{locale === "es" ? "Empresa:" : "Company:"}</span> SobrePoxi</li>
                 <li><span className="font-medium">{locale === "es" ? "Correo electrónico:" : "Email:"}</span> info@sobrepoxi.com</li>
-                <li><span className="font-medium">{locale === "es" ? "Teléfono:" : "Phone:"}</span> +57 301 234 5678</li>
-                <li><span className="font-medium">{locale === "es" ? "Sitio web:" : "Website:"}</span> www.sobrepoxi.com</li>
-                <li><span className="font-medium">{locale === "es" ? "Dirección:" : "Address:"}</span> Calle 123 #45-67, Bogotá, Colombia</li>
+                <li><span className="font-medium">{locale === "es" ? "Teléfono:" : "Phone:"}</span> +506 8585 0000</li>
+                <li><span className="font-medium">{locale === "es" ? "Sitio web:" : "Website:"}</span> https://sobrepoxi.com</li>
+                <li><span className="font-medium">{locale === "es" ? "Dirección:" : "Address:"}</span> {locale === "es" ? "Centro Comercial Velasuma, 2da planta, local 9, San Isidro, Vázquez de Coronado, San José, Costa Rica" : "Centro Comercial Velasuma, 2nd floor, unit 9, San Isidro, Vázquez de Coronado, San José, Costa Rica"}</li>
               </ul>
               <p className="text-gray-400 text-sm mt-4">
                 {locale === "es" 

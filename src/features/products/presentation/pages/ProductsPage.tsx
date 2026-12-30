@@ -4,6 +4,7 @@ import { buildMetadata } from "@/shared/seo/seoConfig";
 import { JsonLd } from "@/shared/seo/JsonLd";
 import { LoadingGallery as Loading, ProductsPageContent } from "@/features/products";
 import { createServerSupabaseClient } from '@/shared/supabase/server';
+import { CatalogIndex } from '../components/CatalogIndex';
 
 /**
  * Página de productos que muestra todos los productos disponibles.
@@ -108,6 +109,7 @@ export default async function ProductsPage({ params }: { params: tParams }) {
       <Suspense fallback={<Loading />}>
         <ProductsPageContent />
       </Suspense>
+      <CatalogIndex locale={locale === 'es' ? 'es' : 'en'} />
       
       {/* Schema.org markup for Products page */}
       {/* Items are category pages, not purchasable products: typed as WebPage so
@@ -123,7 +125,7 @@ export default async function ProductsPage({ params }: { params: tParams }) {
               "position": 1,
               "item": {
                 "@type": "WebPage",
-                "name": locale === "es" ? "Muebles de Lujo en Resina y Madera" : "Luxury Resin & Wood Furniture",
+                "name": locale === "es" ? "Muebles de madera y resina epóxica" : "Wood and epoxy resin furniture",
                 "description": locale === "es"
                   ? "Piezas únicas de mobiliario artesanal en madera y resina epóxica."
                   : "Unique handcrafted furniture in wood and epoxy resin.",
@@ -135,7 +137,7 @@ export default async function ProductsPage({ params }: { params: tParams }) {
               "position": 2,
               "item": {
                 "@type": "WebPage",
-                "name": locale === "es" ? "Pisos Epóxicos Residenciales y Comerciales" : "Residential & Commercial Epoxy Floors",
+                "name": locale === "es" ? "Instalación de pisos epóxicos" : "Epoxy floor installation",
                 "description": locale === "es"
                   ? "Pisos epóxicos de lujo y diseño para residencias, oficinas y espacios comerciales."
                   : "Luxury and designer epoxy floors for residences, offices, and commercial spaces.",

@@ -47,16 +47,92 @@ export interface Guide {
 
 const guidesES: Guide[] = [
   {
+    slug: "piso-epoxico-vs-porcelanato",
+    locale: "es",
+    title: "¿Piso epóxico o porcelanato? Cuál conviene para tu casa o negocio",
+    metaTitle: "Piso epóxico o porcelanato: diferencias y cuál conviene | SobrePoxi",
+    metaDescription: "Comparación honesta entre piso epóxico y porcelanato en Costa Rica: juntas, rayas, sol, reparación, instalación y costo. Cuándo conviene cada uno.",
+    keywords: "piso epóxico o porcelanato, diferencia piso epóxico y porcelanato, porcelanato líquido o porcelanato, piso epóxico sobre cerámica, mejor piso para casa Costa Rica",
+    heroTitle: "¿Piso epóxico o porcelanato?",
+    heroSubtitle: "En qué gana cada uno y cuándo no te conviene el epóxico",
+    publishedDate: "2026-12-30",
+    updatedDate: "2026-12-30",
+    readingTime: "6 min",
+    category: "Pisos Residenciales",
+    categorySlug: "pisos-residenciales",
+    sections: [
+      {
+        heading: "La respuesta corta",
+        content: `<p>El <strong>piso epóxico</strong> conviene cuando querés una superficie sin juntas, un diseño que no se repite o cubrir un piso firme sin demolerlo. El <strong>porcelanato</strong> conviene cuando la prioridad es que casi no se raye, cuando el piso recibe sol directo todo el día o cuando querés poder cambiar una sola pieza si se daña.</p>
+<p>Instalamos pisos epóxicos, así que tenemos un interés claro. Por eso esta guía también dice dónde gana el porcelanato.</p>`
+      },
+      {
+        heading: "Comparación punto por punto",
+        content: `<table>
+<thead><tr><th>Punto</th><th>Piso epóxico</th><th>Porcelanato</th></tr></thead>
+<tbody>
+<tr><td>Juntas</td><td>No tiene</td><td>Lleva fragua entre piezas</td></tr>
+<tr><td>Limpieza</td><td>Mopa y jabón neutro</td><td>Fácil, pero la fragua se mancha con el tiempo</td></tr>
+<tr><td>Rayas</td><td>Puede marcarse con arena o muebles arrastrados</td><td>Resiste mejor</td></tr>
+<tr><td>Sol directo</td><td>Necesita capa final con protección ultravioleta</td><td>No cambia de color</td></tr>
+<tr><td>Diseño</td><td>Se hace en el sitio y es único</td><td>Se escoge de un catálogo</td></tr>
+<tr><td>Reparación</td><td>Se lija y se recubre el área</td><td>Se cambia la pieza, si todavía se consigue</td></tr>
+<tr><td>Sobre un piso existente</td><td>Muchas veces sí, si está firme y seco</td><td>Se puede, pero sube más el nivel</td></tr>
+<tr><td>Resbaloso mojado</td><td>Depende del acabado: hay con textura</td><td>Depende de la pieza: hay con textura</td></tr>
+</tbody>
+</table>`
+      },
+      {
+        heading: "¿Cuál sale más barato?",
+        content: `<p>No se puede comparar solo el precio de la caja contra el precio del metro instalado. El porcelanato lleva la pieza, el pegamento, la fragua, los cortes, la mano de obra y, si hay un piso viejo, la demolición y el acarreo del escombro.</p>
+<p>El piso epóxico se cotiza ya instalado: el precio orientativo es de <strong>₡75.000 a ₡96.100 por m²</strong>, IVA incluido, con el sistema estándar de 5 mm. Ese rango no se multiplica por el área; el total exacto lo confirma la visita técnica.</p>
+<p>La forma justa de comparar es pedir las dos cotizaciones completas, con todo incluido, para el mismo espacio.</p>`
+      },
+      {
+        heading: "¿Y el «porcelanato líquido»?",
+        content: `<p>A pesar del nombre, el <strong>porcelanato líquido</strong> no es porcelanato. Es un piso de resina autonivelante, brillante y sin juntas. Si te lo ofrecen, preguntá lo mismo que preguntarías por cualquier piso epóxico: qué espesor lleva, cómo preparan el concreto y qué capa final usan.</p>`
+      },
+      {
+        heading: "Cuándo no te recomendamos un piso epóxico",
+        content: `<ul>
+<li><strong>Hay humedad que sube del suelo.</strong> Primero se resuelve la humedad; si no, el piso se puede levantar.</li>
+<li><strong>El piso actual está flojo.</strong> Las piezas que suenan huecas se quitan y se rellenan antes de aplicar.</li>
+<li><strong>Buscás un piso que no muestre ni una raya.</strong> Un negro espejo las muestra. Un tono claro o las escamas disimulan mucho más.</li>
+<li><strong>No podés dejar libre el espacio.</strong> Hay que esperar 24 horas para caminar y de 5 a 7 días para el uso completo.</li>
+</ul>`
+      },
+      {
+        heading: "Qué elegir según el espacio",
+        content: `<ul>
+<li><strong>Cochera:</strong> epóxico con escamas. Aguanta aceite y se lava fácil.</li>
+<li><strong>Sala y comedor:</strong> los dos funcionan. Epóxico si querés un diseño único; porcelanato si hay mucho sol y mascotas grandes.</li>
+<li><strong>Baño:</strong> los dos, siempre con textura antideslizante.</li>
+<li><strong>Bodega o taller:</strong> epóxico industrial. Las piezas se quiebran con golpes y las juntas acumulan suciedad.</li>
+<li><strong>Terraza a pleno sol:</strong> porcelanato para exterior, o resina con capa protectora si buscás un acabado especial.</li>
+</ul>`
+      }
+    ],
+    faqs: [
+      { question: "¿Qué dura más, el piso epóxico o el porcelanato?", answer: "Los dos duran muchos años si se instalan bien. Un piso epóxico profesional dura entre 15 y 20 años y se puede recubrir. El porcelanato resiste mejor las rayas, pero una pieza quebrada se tiene que reemplazar." },
+      { question: "¿Se puede poner piso epóxico sobre porcelanato?", answer: "En muchos casos sí, si las piezas están firmes y no hay humedad. La superficie se lija para que la resina se adhiera. Se confirma en la visita técnica." },
+      { question: "¿El porcelanato líquido es lo mismo que el piso epóxico?", answer: "Sí, es un nombre comercial para el piso de resina autonivelante brillante. No lleva piezas ni fragua." },
+      { question: "¿Cuál es mejor para una cochera?", answer: "El epóxico con escamas, porque resiste aceite, no tiene juntas y su textura ayuda a no resbalar." }
+    ],
+    relatedSlugs: ["pisos-epoxicos-modernos-para-interiores", "precios-pisos-epoxicos-costa-rica", "tipos-de-resina-epoxica"],
+    ctaText: "¿Todavía con dudas? Mandanos una foto de tu piso y te decimos si te conviene",
+    ctaLink: "/contact"
+  },
+  {
     slug: "pisos-epoxicos-para-cocheras",
     locale: "es",
     title: "Pisos Epóxicos para Cocheras: Diseños, Tipos y Beneficios",
-    metaTitle: "Pisos Epóxicos para Cocheras | Diseños Modernos y Duraderos | SobrePoxi",
-    metaDescription: "Guía completa sobre pisos epóxicos para cocheras y garajes. Descubre diseños modernos, tipos de resina, beneficios, costos y por qué son la mejor opción para tu cochera en Costa Rica.",
+    metaTitle: "Pisos para cocheras en Costa Rica: epóxico, diseños y precio | SobrePoxi",
+    metaDescription: "Piso epóxico para cochera en Costa Rica: qué acabado aguanta aceite y llantas, cuánto tarda y cuánto cuesta. ₡75.000 – ₡96.100 por m² instalado, IVA incluido.",
     keywords: "pisos epóxicos cochera, resina epóxica garaje, diseños cochera epóxico, piso garaje moderno, pisos para cochera Costa Rica, recubrimiento epóxico garaje",
     heroTitle: "Pisos Epóxicos para Cocheras",
     heroSubtitle: "Transforma tu garaje con un piso resistente, moderno y fácil de mantener",
     publishedDate: "2026-02-08",
-    updatedDate: "2026-02-08",
+    updatedDate: "2026-12-30",
     readingTime: "12 min",
     category: "Pisos Residenciales",
     categorySlug: "pisos-residenciales",
@@ -525,7 +601,7 @@ const guidesES: Guide[] = [
     heroTitle: "Muebles de Resina Epóxica",
     heroSubtitle: "Piezas únicas donde la naturaleza se encuentra con el arte",
     publishedDate: "2026-02-08",
-    updatedDate: "2026-02-08",
+    updatedDate: "2026-12-30",
     readingTime: "7 min",
     category: "Muebles",
     categorySlug: "muebles",
@@ -575,7 +651,7 @@ const guidesES: Guide[] = [
       }
     ],
     faqs: [
-      { question: "¿Cuánto cuesta una mesa río?", answer: "No publicamos precios: cada pieza se cotiza a la medida según la medida, la madera y el diseño. Mandanos tu idea y las medidas por WhatsApp y te damos presupuesto para tu proyecto específico." },
+      { question: "¿Cuánto cuesta una mesa río?", answer: "Depende del tamaño, la madera, el ancho del río y la base; cada pieza se cotiza a la medida. Mandanos tu idea y las medidas por WhatsApp y te damos presupuesto para tu proyecto específico." },
       { question: "¿La resina de las mesas se pone amarilla?", answer: "Las resinas de calidad profesional que usamos en SobrePoxi incluyen estabilizadores UV que minimizan el amarillamiento. Además, aplicamos topcoats protectores UV para mantener la transparencia durante años." },
       { question: "¿Se puede usar una mesa río como mesa de comedor diaria?", answer: "Sí. Con el acabado protector adecuado, una mesa río es completamente funcional para uso diario. Resiste calor moderado, manchas y humedad. Recomendamos usar posavasos para bebidas muy calientes." },
       { question: "¿Cuánto tiempo toma hacer una mesa río?", answer: "El plazo depende del tamaño y la complejidad de la pieza y se confirma en la cotización. Mandanos tu idea por WhatsApp y te damos los tiempos de tu proyecto." }
@@ -817,19 +893,19 @@ const guidesES: Guide[] = [
     locale: "es",
     title: "Precio de Mesas de Resina Epóxica en Costa Rica 2026: Guía de Costos",
     metaTitle: "Precio Mesa de Resina Epóxica 2026 | Mesas Río Costa Rica | SobrePoxi",
-    metaDescription: "Cuánto cuesta una mesa de resina epóxica o mesa río en Costa Rica: no publicamos precios, cada pieza se cotiza a la medida según tamaño, madera y diseño. Cotización por WhatsApp.",
+    metaDescription: "Qué define el precio de una mesa río o de resina y madera en Costa Rica: tamaño, ancho del río, madera y base. Mandanos la medida y te cotizamos por WhatsApp.",
     keywords: "precio mesa resina epóxica, costo mesa río, precio mesa epoxi Costa Rica, mesa centro resina precio, cuánto cuesta mesa río CR, mesa madera resina precio",
     heroTitle: "Precio de Mesas de Resina Epóxica",
     heroSubtitle: "Cómo se define el precio de una mesa río en Costa Rica: factores y cotización a medida",
     publishedDate: "2026-07-27",
-    updatedDate: "2026-07-27",
+    updatedDate: "2026-12-30",
     readingTime: "7 min",
     category: "Precios y Costos",
     categorySlug: "precios",
     sections: [
       {
         heading: "Cómo se define el precio de tu mesa",
-        content: `<p>Los muebles se cotizan a medida según el diseño: no publicamos rangos de precios porque cada pieza es distinta. Estos son los factores que definen el precio de tu mesa de resina:</p>
+        content: `<p>Cada mesa se cotiza a la medida, porque no hay dos iguales. Estos son los factores que definen el precio de tu mesa de resina:</p>
 <ul>
 <li><strong>Tamaño y medidas:</strong> largo y ancho según el espacio donde va a vivir la pieza</li>
 <li><strong>Madera:</strong> tipo de madera y borde natural elegido</li>
@@ -874,7 +950,7 @@ const guidesES: Guide[] = [
       }
     ],
     faqs: [
-      { question: "¿Cuánto cuesta una mesa río en Costa Rica?", answer: "No publicamos precios: cada pieza se cotiza a la medida según la medida, la madera y el diseño. Mandanos las medidas, fotos del espacio y tu idea por WhatsApp y te damos presupuesto para tu proyecto." },
+      { question: "¿Cuánto cuesta una mesa río en Costa Rica?", answer: "Depende del tamaño, la madera, el ancho del río y la base; cada pieza se cotiza a la medida. Mandanos las medidas, fotos del espacio y tu idea por WhatsApp y te damos presupuesto para tu proyecto." },
       { question: "¿Por qué las mesas de resina son tan caras?", answer: "Porque son piezas únicas artesanales. Cada mesa requiere: selección de madera con borde vivo, construcción de molde a medida, vertido de resina premium en múltiples capas, curado controlado, y lijado y pulido progresivo. Cada etapa es trabajo manual a pedido." },
       { question: "¿Vale la pena invertir en una mesa de resina?", answer: "Sí, si buscas una pieza única y duradera. A diferencia de muebles en serie que se reemplazan cada pocos años, una mesa de resina bien hecha dura décadas. Es arte funcional, no solo un mueble." },
       { question: "¿Hacen envíos las mesas de resina dentro de Costa Rica?", answer: "Coordinamos la entrega e instalación según tu zona; las mesas grandes requieren embalaje especial para protección. Escribinos por WhatsApp y te confirmamos la logística para tu proyecto." }
@@ -977,13 +1053,13 @@ const guidesES: Guide[] = [
     slug: "que-es-mesa-rio",
     locale: "es",
     title: "Qué es una mesa río: madera de borde natural y resina epóxica",
-    metaTitle: "Qué es una mesa río | Madera y resina | SobrePoxi",
+    metaTitle: "Mesa río: qué es, cómo se hace y qué tamaño elegir | SobrePoxi",
     metaDescription: "Descubra qué es una mesa río: madera de borde natural unida por un cauce de resina epóxica. Cada pieza es única por su veta. Video incluido.",
     keywords: "qué es mesa río, mesa río madera resina, mesa resina epóxica, muebles resina Costa Rica, river table Costa Rica",
     heroTitle: "Qué es una mesa río",
     heroSubtitle: "Madera de borde natural y resina epóxica en una pieza única",
     publishedDate: "2026-10-20",
-    updatedDate: "2026-10-20",
+    updatedDate: "2026-12-30",
     readingTime: "4 min",
     category: "Aprenda",
     categorySlug: "aprenda",

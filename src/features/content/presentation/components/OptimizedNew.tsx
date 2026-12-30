@@ -14,6 +14,7 @@ import {
   Award,
   Zap,
   Hammer,
+  Home,
   Sparkles,
   Factory,
   Gem,
@@ -250,63 +251,31 @@ function HeroSection({ locale }: { locale: string }) {
   );
 }
 
+const WEB_V2 = 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2';
+
+const SERVICES_ES = [
+  { icon: Home, title: 'Pisos epóxicos para casas', desc: 'Sala, cocina, baño, terraza y cochera en una sola superficie sin juntas.', href: '/pisos-epoxicos-residenciales', img: `${WEB_V2}/luxury-floor.webp`, tag: 'Residencial' },
+  { icon: Sparkles, title: 'Pisos epóxicos decorativos', desc: 'Metálicos, efecto mármol, sparkle, escamas y 3D, con el color que elijás.', href: '/pisos-epoxicos-decorativos', img: `${WEB_V2}/pisob1.webp`, tag: 'Diseño' },
+  { icon: Gem, title: 'Pisos epóxicos premium', desc: 'Para residencias de alta gama, hoteles y showrooms, con muestra previa.', href: '/pisos-epoxicos-premium', img: `${WEB_V2}/pisog1.webp`, tag: 'Exclusivo' },
+  { icon: Factory, title: 'Pisos epóxicos industriales', desc: 'Bodegas, plantas, talleres y comercios. Por etapas, sin detener la operación.', href: '/industrial-epoxy-flooring', img: `${WEB_V2}/industrial-floor.webp`, tag: 'Industrial' },
+  { icon: TreePine, title: 'Mesas de resina y madera', desc: 'Mesas río, comedores y mesas de centro hechas a tu medida.', href: '/mesas-de-resina-epoxica', img: `${WEB_V2}/muebles-banner.webp`, tag: 'Mesas río' },
+  { icon: Hammer, title: 'Muebles de alta gama', desc: 'Barras, escritorios, islas, consolas y cabeceras en madera maciza con resina.', href: '/luxury-furniture', img: '/main2.webp', tag: 'A la medida' },
+];
+
+const SERVICES_EN: typeof SERVICES_ES = [
+  { icon: Home, title: 'Epoxy floors for homes', desc: 'Living room, kitchen, bathroom, terrace and garage in one seamless surface.', href: '/pisos-epoxicos-residenciales', img: `${WEB_V2}/luxury-floor.webp`, tag: 'Residential' },
+  { icon: Sparkles, title: 'Decorative epoxy floors', desc: 'Metallic, marble effect, sparkle, flakes and 3D, in the color you choose.', href: '/pisos-epoxicos-decorativos', img: `${WEB_V2}/pisob1.webp`, tag: 'Design' },
+  { icon: Gem, title: 'Premium epoxy floors', desc: 'For high-end residences, hotels and showrooms, with a sample first.', href: '/pisos-epoxicos-premium', img: `${WEB_V2}/pisog1.webp`, tag: 'Exclusive' },
+  { icon: Factory, title: 'Industrial epoxy floors', desc: 'Warehouses, plants, workshops and shops. In stages, without stopping work.', href: '/industrial-epoxy-flooring', img: `${WEB_V2}/industrial-floor.webp`, tag: 'Industrial' },
+  { icon: TreePine, title: 'Resin and wood tables', desc: 'River tables, dining tables and coffee tables made to measure.', href: '/mesas-de-resina-epoxica', img: `${WEB_V2}/muebles-banner.webp`, tag: 'River tables' },
+  { icon: Hammer, title: 'High-end furniture', desc: 'Bars, desks, islands, consoles and headboards in solid wood and resin.', href: '/luxury-furniture', img: '/main2.webp', tag: 'Custom' },
+];
+
 /* =========================================================================
- * SERVICES SECTION — 3 main divisions
+ * SERVICES SECTION — one card per search family
  * ========================================================================= */
 function ServicesSection({ locale }: { locale: string }) {
-  const services = locale === 'es'
-    ? [
-        {
-          icon: Factory,
-          title: 'Pisos Epóxicos Industriales',
-          desc: 'Alto rendimiento para fábricas, bodegas, plantas de producción y estacionamientos. Resistencia química y mecánica certificada.',
-          href: '/industrial-epoxy-flooring',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/industrial-floor.webp',
-          tag: 'Industrial',
-        },
-        {
-          icon: Gem,
-          title: 'Pisos Epóxicos de Lujo',
-          desc: 'Diseños 3D, efectos mármol, espejo y metálicos para residencias, oficinas premium y espacios comerciales.',
-          href: '/epoxy-floors',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp',
-          tag: 'Residencial',
-        },
-        {
-          icon: TreePine,
-          title: 'Muebles de Lujo',
-          desc: 'Mesas river table, barras, escritorios y piezas únicas en madera y resina epóxica hechas a medida.',
-          href: '/luxury-furniture',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/muebles-banner.webp',
-          tag: 'Artesanal',
-        },
-      ]
-    : [
-        {
-          icon: Factory,
-          title: 'Industrial Epoxy Flooring',
-          desc: 'High-performance solutions for factories, warehouses, production plants and parking facilities. Certified chemical and mechanical resistance.',
-          href: '/industrial-epoxy-flooring',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/industrial-floor.webp',
-          tag: 'Industrial',
-        },
-        {
-          icon: Gem,
-          title: 'Luxury Epoxy Floors',
-          desc: '3D designs, marble, mirror and metallic effects for residences, premium offices and commercial spaces.',
-          href: '/epoxy-floors',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp',
-          tag: 'Residential',
-        },
-        {
-          icon: TreePine,
-          title: 'Luxury Furniture',
-          desc: 'River tables, bars, desks and unique pieces in wood and epoxy resin, made to measure.',
-          href: '/luxury-furniture',
-          img: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/pacific-xl/main2.webp',
-          tag: 'Artisan',
-        },
-      ];
+  const services = locale === 'es' ? SERVICES_ES : SERVICES_EN;
 
   return (
     <section className="py-16 sm:py-20 bg-[#0e0e0e]">
@@ -323,7 +292,7 @@ function ServicesSection({ locale }: { locale: string }) {
         </div>
 
         {/* Services grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {services.map((svc, i) => (
             <Link
               key={i}
@@ -689,7 +658,7 @@ function OptimizedNewHomeContent({ locale }: { locale?: string }) {
       {/* 2. Trust marquee */}
       <TrustMarquee locale={resolvedLocale} />
 
-      {/* 3. Services — 3 main divisions */}
+      {/* 3. Services */}
       <ServicesSection locale={resolvedLocale} />
 
       {/* 4. Products by category */}

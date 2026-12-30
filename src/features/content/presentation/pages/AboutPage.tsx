@@ -7,7 +7,7 @@
  *  – Mantiene SSR, Type-safety y SEO helpers
  * ----------------------------------------------------------------------- */
 
-import Link                      from "next/link";
+import { Link }                  from "@/shared/i18n/navigation";
 
 import Image                     from "next/image";
 import type { Metadata }         from "next";
@@ -123,7 +123,7 @@ export default async function AboutPage({ params }: { params: ParamsPromise }) {
                 {locale === "es" ? "Superficies artísticas que definen residencias y espacios comerciales con acabados tipo mármol, metálicos y personalizados." : "Artistic surfaces that define residences and commercial spaces with marble-like, metallic, and custom finishes."}
               </p>
               <Link
-                href="/luxury-design-flooring"
+                href="/pisos-epoxicos-premium"
                 className="inline-block bg-gold-gradient-90 hover:bg-gold-gradient-bright text-black font-medium px-4 py-2 rounded-md transition"
               >
                 {locale === "es" ? "Ver Diseños" : "View Designs"}

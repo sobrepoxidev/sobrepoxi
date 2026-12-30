@@ -3,11 +3,22 @@ import { Link } from '@/shared/i18n/navigation';
 import { Facebook, Instagram, Phone, Mail, Youtube, MapPin } from 'lucide-react';
 import Image from 'next/image';
 
+const SERVICE_LINKS = [
+  { href: '/epoxy-floors', es: 'Instalación de pisos epóxicos', en: 'Epoxy floor installation' },
+  { href: '/pisos-epoxicos-residenciales', es: 'Pisos para casas', en: 'Floors for homes' },
+  { href: '/pisos-epoxicos-decorativos', es: 'Pisos decorativos', en: 'Decorative floors' },
+  { href: '/pisos-epoxicos-premium', es: 'Pisos premium', en: 'Premium floors' },
+  { href: '/industrial-epoxy-flooring', es: 'Pisos industriales', en: 'Industrial floors' },
+  { href: '/mesas-de-resina-epoxica', es: 'Mesas de resina y madera', en: 'Resin and wood tables' },
+  { href: '/luxury-furniture', es: 'Muebles a la medida', en: 'Custom furniture' },
+  { href: '/guias', es: 'Guías y precios', en: 'Guides' },
+];
+
 export default function Footer({ locale }: { locale: string }) {
   return (
     <footer className="bg-[#000000] text-white py-2 px-4 border-t-4 border-gold-500">
       <div className="container mx-auto max-w-7xl">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-5">
           {/* Logo y descripción */}
           <div className="space-y-4 flex flex-col items-center">
             <div className="flex items-center">
@@ -27,6 +38,22 @@ export default function Footer({ locale }: { locale: string }) {
                 : 'Luxury furniture and designer epoxy floors handcrafted in Costa Rica'}
             </p>
           </div>
+
+          {/* Servicios */}
+          <nav aria-label={locale === 'es' ? 'Servicios' : 'Services'}>
+            <h3 className="text-lg font-semibold mb-4 gold-gradient-bright">
+              {locale === 'es' ? 'Servicios' : 'Services'}
+            </h3>
+            <ul>
+              {SERVICE_LINKS.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="inline-block py-1 text-gray-300 transition-colors hover:text-amber-300">
+                    {locale === 'es' ? link.es : link.en}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           {/* Contacto */}
           <div>

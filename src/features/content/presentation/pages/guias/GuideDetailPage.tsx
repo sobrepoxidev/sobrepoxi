@@ -17,6 +17,8 @@ import {
 import { JsonLd } from "@/shared/seo/JsonLd";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/shared/seo/structuredData";
 import { SEO_CONFIG } from "@/shared/seo/seoConfig";
+import { buildWhatsAppUrl } from "@/shared/contact/whatsapp";
+import { getGuideLanding } from "../../../application/guides/guideLanding";
 import FloorCalculator from "../../components/FloorCalculator";
 import {
   Clock,
@@ -109,6 +111,13 @@ export default async function GuideDetailPage({
   }
 
   const relatedGuides = getRelatedGuides(guide);
+  const landing = getGuideLanding(guide, locale);
+  const whatsAppUrl = buildWhatsAppUrl(
+    locale === "es"
+      ? `Hola SobrePoxi, leí la guía "${guide.title}" y quiero cotizar`
+      : `Hello SobrePoxi, I read the guide "${guide.title}" and would like a quote`,
+    `guia.${guide.slug}`
+  );
 
   const t = {
     breadcrumbHome: locale === "es" ? "Inicio" : "Home",
@@ -191,6 +200,7 @@ export default async function GuideDetailPage({
       year: "numeric",
       month: "long",
       day: "numeric",
+      timeZone: "UTC",
     });
   };
 
@@ -423,13 +433,23 @@ export default async function GuideDetailPage({
                   ? "Nuestros expertos te asesoran sin compromiso"
                   : "Our experts advise you with no obligation"}
               </p>
-              <Link
-                href={`/${locale}${guide.ctaLink}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-gold-gradient px-5 py-2.5 font-semibold text-black hover:opacity-90 transition-opacity text-sm"
-              >
-                {locale === "es" ? "Contactar ahora" : "Contact now"}
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a
+                  href={whatsAppUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-gold-gradient px-5 py-2.5 font-semibold text-black hover:opacity-90 transition-opacity text-sm"
+                >
+                  {locale === "es" ? "Cotizar por WhatsApp" : "Quote on WhatsApp"}
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+                <Link
+                  href={`/${locale}${landing.href}`}
+                  className="inline-flex min-h-11 items-center text-sm text-amber-400 hover:text-amber-300"
+                >
+                  {landing.label}
+                </Link>
+              </div>
             </div>
 
             {/* ─── Related Guides ─── */}

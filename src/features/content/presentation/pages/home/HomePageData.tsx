@@ -2,6 +2,7 @@ import { createServerClient } from '@supabase/ssr'
 import { cookies } from 'next/headers'
 import { Database } from '@/shared/types/database'
 import { OptimizedNew } from '@/features/content'
+import { DUPLICATE_PRODUCTS } from '@/shared/seo/duplicateProducts'
 
 export default async function HomePageData({ locale }: { locale: string }) {
   const cookieStore = await cookies()
@@ -68,6 +69,10 @@ export default async function HomePageData({ locale }: { locale: string }) {
   }
 
   return (
-    <OptimizedNew initialCategories={categories || []} initialProducts={initialProducts} locale={locale} />
+    <OptimizedNew
+      initialCategories={categories || []}
+      initialProducts={initialProducts.filter(({ name }) => !(name && name in DUPLICATE_PRODUCTS))}
+      locale={locale}
+    />
   )
 }

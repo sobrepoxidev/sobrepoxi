@@ -283,9 +283,9 @@ export default async function PoliticaPrivacidadPage({ params }: { params: tPara
               {locale === "es" ? "Si tiene preguntas, inquietudes o solicitudes relacionadas con esta Política de Privacidad o el procesamiento de sus datos personales, puede contactarnos a través de:" : "If you have questions, concerns, or requests related to this Privacy Policy or the processing of your personal data, you can contact us through:"}
             </p>
             <ul className="space-y-3 pl-5 list-disc mt-4">
-              <li>{locale === "es" ? "Correo electrónico: info@handsmadeart.com" : "Email: info@handsmadeart.com"}</li>
+              <li>{locale === "es" ? "Correo electrónico: info@sobrepoxi.com" : "Email: info@sobrepoxi.com"}</li>
               <li>{locale === "es" ? "Formulario de contacto en nuestra plataforma" : "Contact form on our platform"}</li>
-              <li>{locale === "es" ? "Dirección postal: [Dirección física de la empresa]" : "Postal address: [Physical address of the company]"}</li>
+              <li>{locale === "es" ? "Dirección postal: Centro Comercial Velasuma, 2da planta, local 9, San Isidro, Vázquez de Coronado, San José, Costa Rica" : "Postal address: Centro Comercial Velasuma, 2nd floor, unit 9, San Isidro, Vázquez de Coronado, San José, Costa Rica"}</li>
             </ul>
             <p className="mt-4">
               {locale === "es" ? "Nos comprometemos a responder a cualquier consulta o solicitud dentro de un plazo razonable y, en cualquier caso, dentro de los plazos establecidos por la ley aplicable." : "We commit to responding to any inquiries or requests within a reasonable time frame and, in any case, within the time limits established by applicable law."}

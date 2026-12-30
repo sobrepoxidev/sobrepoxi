@@ -29,6 +29,14 @@ const sansDisplay = Inter({
 
 export type tParams = Promise<{ id: string; locale: "es" | "en" }>;
 
+const PROVINCE_LINKS = [
+  { name: "San José", slug: "san-jose" },
+  { name: "Alajuela", slug: "alajuela" },
+  { name: "Cartago", slug: "cartago" },
+  { name: "Heredia", slug: "heredia" },
+  { name: "Guanacaste", slug: "guanacaste" },
+];
+
 /* ──────────── SEO metadata ──────────── */
 export async function generateMetadata(
   { params }: { params: tParams }
@@ -42,8 +50,8 @@ export async function generateMetadata(
       ? "Pisos Epóxicos en Costa Rica | Diseños Únicos, Metálicos y 3D | SobrePoxi"
       : "Epoxy Floors in Costa Rica | Unique Metallic & 3D Designs | SobrePoxi",
     description: locale === "es"
-      ? "Pisos epóxicos de lujo en Costa Rica: efectos metálicos, mármol, 3D y más. Instalación profesional para cocheras, salas, comercios e industria. Cotización gratuita. 15+ años de durabilidad."
-      : "Luxury epoxy floors in Costa Rica: metallic, marble, 3D effects and more. Professional installation for garages, living rooms, commercial and industrial. Free quote. 15+ year durability.",
+      ? "Instalación de pisos epóxicos en Costa Rica: metálicos, mármol, 3D e industriales. ₡75.000 – ₡96.100 por m² instalado, IVA incluido. Cotizá por WhatsApp."
+      : "Epoxy floor installation in Costa Rica: metallic, marble, 3D and industrial. ₡75,000 – ₡96,100 per m² installed, VAT included. Quote on WhatsApp.",
     keywords: locale === "es"
       ? "pisos epóxicos Costa Rica, pisos metálicos, pisos 3D, pisos resina epóxica, instalación pisos epóxicos, pisos decorativos, pisos sin juntas, pisos cochera, pisos industriales, sobrepoxi"
       : "epoxy floors Costa Rica, metallic floors, 3D floors, epoxy resin flooring, epoxy floor installation, decorative floors, seamless floors, garage floors, industrial floors, sobrepoxi"
@@ -76,20 +84,23 @@ export default async function EpoxyFloorsPage(
     {
       title: locale === "es" ? "Precios y guías" : "Prices and guides",
       items: [
-        { label: locale === "es" ? "Precios de pisos epóxicos en Costa Rica 2026" : "Epoxy floor prices in Costa Rica 2026", href: `/${locale}/guias/precios-pisos-epoxicos-costa-rica`, note: locale === "es" ? "Tabla por sistema y comparación" : "Table by system and comparison" },
-        { label: locale === "es" ? "Costo por metro cuadrado, desglosado" : "Cost per square metre, broken down", href: `/${locale}/guias/costo-piso-epoxico-metro-cuadrado`, note: locale === "es" ? "Material, mano de obra y preparación" : "Material, labour and preparation" },
-        { label: locale === "es" ? "Cuánto cuesta un piso para cochera" : "What a garage floor costs", href: `/${locale}/guias/cuanto-cuesta-piso-epoxico-cochera`, note: locale === "es" ? "Rango por tamaño y acabado" : "Range by size and finish" },
-        { label: locale === "es" ? "Tipos de resina epóxica" : "Types of epoxy resin", href: `/${locale}/guias/tipos-de-resina-epoxica`, note: locale === "es" ? "Cuál sirve para cada uso" : "Which one fits each use" },
-        { label: locale === "es" ? "Mantenimiento de pisos epóxicos" : "Epoxy floor maintenance", href: `/${locale}/guias/mantenimiento-pisos-epoxicos`, note: locale === "es" ? "Cómo hacer que dure 15 años" : "How to make it last 15 years" },
-        { label: locale === "es" ? "Diseños y tendencias" : "Designs and trends", href: `/${locale}/guias/disenos-pisos-epoxicos-tendencias`, note: locale === "es" ? "Ideas por ambiente" : "Ideas by room" },
+        { label: locale === "es" ? "Precios de pisos epóxicos en Costa Rica 2026" : "Epoxy floor prices and calculator", href: locale === "es" ? "/es/guias/precios-pisos-epoxicos-costa-rica" : "/en/resina-epoxica-para-pisos#calculadora", note: locale === "es" ? "Tabla por sistema y comparación" : "Per m², installed" },
+        { label: locale === "es" ? "Costo por metro cuadrado, desglosado" : "Modern epoxy floors for interiors", href: locale === "es" ? "/es/guias/costo-piso-epoxico-metro-cuadrado" : "/en/guias/modern-epoxy-floors-interiors", note: locale === "es" ? "Material, mano de obra y preparación" : "Living rooms, kitchens and bedrooms" },
+        { label: locale === "es" ? "Cuánto cuesta un piso para cochera" : "Epoxy floors for garages", href: locale === "es" ? "/es/guias/cuanto-cuesta-piso-epoxico-cochera" : "/en/guias/epoxy-flooring-garages", note: locale === "es" ? "Rango por tamaño y acabado" : "Finishes that handle oil and tires" },
+        { label: locale === "es" ? "Tipos de resina epóxica" : "Types of epoxy resin", href: locale === "es" ? "/es/guias/tipos-de-resina-epoxica" : "/en/guias/types-of-epoxy-resin", note: locale === "es" ? "Cuál sirve para cada uso" : "Which one fits each use" },
+        { label: locale === "es" ? "Mantenimiento de pisos epóxicos" : "Epoxy floor maintenance", href: locale === "es" ? "/es/guias/mantenimiento-pisos-epoxicos" : "/en/guias/epoxy-floor-maintenance", note: locale === "es" ? "Cómo hacer que dure 15 años" : "How to make it last 15 years" },
+        { label: locale === "es" ? "Diseños y tendencias" : "Designs and trends", href: locale === "es" ? "/es/guias/disenos-pisos-epoxicos-tendencias" : "/en/guias/epoxy-floor-design-trends", note: locale === "es" ? "Ideas por ambiente" : "Ideas by room" },
       ],
     },
     {
-      title: locale === "es" ? "Sistemas" : "Systems",
+      title: locale === "es" ? "Pisos y muebles por tipo" : "Floors and furniture by type",
       items: [
+        { label: locale === "es" ? "Pisos epóxicos para casas" : "Epoxy floors for homes", href: `/${locale}/pisos-epoxicos-residenciales`, note: locale === "es" ? "Sala, cocina, baño y cochera" : "Living room, kitchen, bathroom and garage" },
+        { label: locale === "es" ? "Pisos epóxicos decorativos" : "Decorative epoxy floors", href: `/${locale}/pisos-epoxicos-decorativos`, note: locale === "es" ? "Metálicos, mármol, sparkle y 3D" : "Metallic, marble, sparkle and 3D" },
+        { label: locale === "es" ? "Pisos epóxicos premium" : "Premium epoxy floors", href: `/${locale}/pisos-epoxicos-premium`, note: locale === "es" ? "Residencias, hoteles y showrooms" : "Residences, hotels and showrooms" },
         { label: locale === "es" ? "Resina epóxica para pisos: precios y calculadora" : "Epoxy resin floors: prices and calculator", href: `/${locale}/resina-epoxica-para-pisos`, note: locale === "es" ? "Calculá el rango de tu espacio" : "Estimate the range for your space" },
         { label: locale === "es" ? "Pisos epóxicos industriales" : "Industrial epoxy floors", href: `/${locale}/industrial-epoxy-flooring`, note: locale === "es" ? "Bodegas, plantas y alto tráfico" : "Warehouses, plants and heavy traffic" },
-        { label: locale === "es" ? "Catálogo completo" : "Full catalogue", href: `/${locale}/products`, note: locale === "es" ? "Pisos y mobiliario" : "Floors and furniture" },
+        { label: locale === "es" ? "Mesas de resina y madera" : "Resin and wood tables", href: `/${locale}/mesas-de-resina-epoxica`, note: locale === "es" ? "Mesas río y comedores a la medida" : "Custom river and dining tables" },
       ],
     },
     {
@@ -98,7 +109,6 @@ export default async function EpoxyFloorsPage(
         { label: locale === "es" ? "Piso Epóxico Negro Sparkle" : "Black Sparkle Epoxy Floor", href: `/${locale}/product/black-sparkle-epoxy-floor`, note: "Sparkle" },
         { label: locale === "es" ? "Piso Epóxico Negro Espejo" : "Black Mirror Epoxy Floor", href: `/${locale}/product/black-mirror-epoxy-floor`, note: locale === "es" ? "Efecto espejo" : "Mirror finish" },
         { label: locale === "es" ? "Piso Epóxico Beige Dorado" : "Beige Gold Epoxy Floor", href: `/${locale}/product/beige-gold-epoxy-floor`, note: locale === "es" ? "Mármol dorado" : "Gold marble" },
-        { label: locale === "es" ? "Piso Epóxico Beige Dorado Marmoleado" : "Beige Gold Marble Epoxy Floor", href: `/${locale}/product/beige-gold-marble-epoxy-floor`, note: locale === "es" ? "Vetas marmoladas" : "Marble veining" },
         { label: locale === "es" ? "Piso Epóxico Rojo Magma" : "Red Magma Epoxy Floor", href: `/${locale}/product/piso-epoxico-rojo-magma`, note: locale === "es" ? "Lava" : "Lava" },
         { label: locale === "es" ? "Terraza Shell Reef" : "Shell Reef Terrace", href: `/${locale}/product/shell-reef-terrace-floor`, note: locale === "es" ? "Exterior" : "Outdoor" },
       ],
@@ -184,7 +194,7 @@ export default async function EpoxyFloorsPage(
       ? "Cada piso es una pieza única — estos son algunos de nuestros trabajos reales"
       : "Each floor is a unique piece — these are some of our real projects",
     // Process
-    processTitle: locale === "es" ? "Nuestro proceso" : "Our process",
+    processTitle: locale === "es" ? "Instalación de pisos epóxicos, paso a paso" : "Epoxy floor installation, step by step",
     steps: locale === "es" ? [
       { num: "01", title: "Visita técnica", desc: "Evaluamos tu espacio: medimos humedad, nivelación y estado del concreto. Te recomendamos el sistema ideal y creamos muestras de color. El costo de la visita se revisa al coordinar la cita según el sitio." },
       { num: "02", title: "Preparación profesional", desc: "Esmerilado mecánico con aspiración de polvo, reparación de grietas y perfilado del sustrato. La base del éxito." },
@@ -632,6 +642,18 @@ export default async function EpoxyFloorsPage(
               </span>
             ))}
           </div>
+          <p className="efx-reveal mx-auto mt-10 max-w-2xl text-center leading-relaxed text-white/70">
+            {locale === "es" ? "Instalamos en todo el país, con páginas propias para " : "We install nationwide, with dedicated pages for "}
+            {PROVINCE_LINKS.map(({ name, slug }, index) => (
+              <span key={slug}>
+                {index > 0 && (index === PROVINCE_LINKS.length - 1 ? (locale === "es" ? " y " : " and ") : ", ")}
+                <Link href={`/${locale}/pisos-epoxicos-${slug}`} className="inline-block py-1 font-medium text-amber-300 underline-offset-4 hover:underline">
+                  {name}
+                </Link>
+              </span>
+            ))}
+            .
+          </p>
         </div>
       </section>
 
