@@ -111,6 +111,7 @@ Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen
 ## Lo que Google no resuelve solo
 
 - Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local. Link para pedirlas: https://g.page/r/CZJm2rdXwJmxEBM/review (enviado a don Mauricio el 2026-12-30).
+- Categorías de la ficha de Google: la principal sigue siendo «Contratista de materiales para pisos»; el 2026-12-30 se agregó «Fabricante de muebles» como secundaria, aprobada por Bryam. No cambiar la principal: los pisos traen la mayoría de las visitas.
 - Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas. Pedidas a don Mauricio el 2026-12-30.
 - Cuáles de las 96 solicitudes pasadas a don Mauricio desde el 9 de octubre se cerraron y en cuánto. Preguntado el 2026-12-30.
 - La madera del Escritorio Cascada. Preguntada dos veces el 2026-12-30; la ficha no la menciona hasta que conteste.
