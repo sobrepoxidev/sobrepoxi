@@ -82,7 +82,7 @@ Se camina a las 24 horas, uso completo entre 5 y 7 días, y el carro entra a los
 ## NO VERIFICADO
 
 - Si el decreto de veda tuvo cambios después de 1997.
-- Horario del sábado: don Mauricio contestó «de ocho a seis» a la pregunta por semana y sábados, sin separar los días. El sitio dice lunes a sábado de 8 a 6 (`src/shared/contact/hours.ts`). La ficha de Google dice lunes a sábado de 7 a 6 y no se tocó.
+- Horario del sábado: don Mauricio contestó «de ocho a seis» a la pregunta por semana y sábados, sin separar los días. El sitio dice lunes a sábado de 8 a 6 (`src/shared/contact/hours.ts`). La ficha de Google decía de 7 a 6; el 2026-12-30 se cambió a lunes a sábado de 8 a 6 con el visto bueno de Bryam. Se le volvió a preguntar por el sábado ese mismo día.
 
 ## Publicación
 
@@ -94,7 +94,7 @@ Pedidos a Google el 2026-12-30 (Search Console, cuenta dueña de la propiedad):
 
 - Mapa del sitio reenviado: leído el mismo día, «Correcto», pasó de 138 a 143 páginas.
 - Indexación solicitada y aceptada para 11 páginas en español: industrial, residenciales, decorativos, premium, mesas, muebles, guía de porcelanato, portada, `/es/epoxy-floors`, Escritorio Cascada y Mesa Playa.
-- El catálogo (`/es/products`) quedó fuera por el cupo diario; ya estaba indexado.
+- El catálogo (`/es/products`) quedó fuera por el cupo diario; ya estaba indexado. Se reintentó a las 9 p. m. del mismo día: «Cuota superada».
 - Antes del pedido, las cinco páginas de servicio nuevas o sin indexar y la guía figuraban como «Google no reconoce esta URL». El pedido no garantiza que Google las indexe ni en qué posición.
 
 ## Después de publicar
@@ -111,6 +111,8 @@ Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen
 ## Lo que Google no resuelve solo
 
 - Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local. Link para pedirlas: https://g.page/r/CZJm2rdXwJmxEBM/review (enviado a don Mauricio el 2026-12-30).
-- Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas.
+- Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas. Pedidas a don Mauricio el 2026-12-30.
+- Cuáles de las 96 solicitudes pasadas a don Mauricio desde el 9 de octubre se cerraron y en cuánto. Preguntado el 2026-12-30.
+- La madera del Escritorio Cascada. Preguntada dos veces el 2026-12-30; la ficha no la menciona hasta que conteste.
 - Un precio «desde» para mesas. Sin cifra, las búsquedas de precio se pierden contra quien sí la publica.
 - Instagram, Pinterest y Marketplace para muebles: la búsqueda de mesas de resina en Google es pequeña.
