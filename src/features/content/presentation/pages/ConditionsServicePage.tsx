@@ -363,8 +363,8 @@ export default async function TerminosCondicionesPage({ params }: { params: tPar
               </ul>
               <p className="text-gray-400 text-sm mt-4">
                 {locale === "es" 
-                  ? "Horario de atención: Lunes a Sábado de 8:00 AM a 6:00 PM"
-                  : "Business hours: Monday to Saturday 8:00 AM to 6:00 PM"
+                  ? "Atención por WhatsApp las 24 horas, todos los días. Visitas al taller con cita."
+                  : "WhatsApp support 24 hours a day, every day. Workshop visits by appointment."
                 }
               </p>
             </div>

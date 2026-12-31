@@ -73,7 +73,7 @@ Salen también en `/mesas-de-resina-epoxica`, en «Dos piezas que salieron de nu
 
 Se publicó primero como «Mesa Cascada»; don Mauricio aclaró por audio el mismo día que es un escritorio de 60 × 130 y que la cascada tiene unas 2 pulgadas de profundidad. La dirección de la página se mantuvo.
 
-**NO VERIFICADO:** la especie de la madera del Escritorio Cascada; la ficha no la menciona. La medida de la Mesa Playa sale de `mesa-playa/clasificacion.md` y del reel aprobado.
+Escritorio Cascada: guanacaste, en una pieza que trajo el cliente. Don Mauricio cree que podría ser cenízaro, pero autorizó publicarla como guanacaste con esa salvedad (2026-12-30). La medida de la Mesa Playa sale de `mesa-playa/clasificacion.md` y del reel aprobado.
 
 ## Un solo plazo de curado
 
@@ -82,7 +82,7 @@ Se camina a las 24 horas, uso completo entre 5 y 7 días, y el carro entra a los
 ## NO VERIFICADO
 
 - Si el decreto de veda tuvo cambios después de 1997.
-- Horario del sábado: don Mauricio contestó «de ocho a seis» a la pregunta por semana y sábados, sin separar los días. El sitio dice lunes a sábado de 8 a 6 (`src/shared/contact/hours.ts`). La ficha de Google decía de 7 a 6; el 2026-12-30 se cambió a lunes a sábado de 8 a 6 con el visto bueno de Bryam. Se le volvió a preguntar por el sábado ese mismo día.
+- Horario: 24 horas, todos los días, por chat; visitas al taller coordinadas. Lo aclararon don Mauricio («es 24 horas») y Bryam la noche del 2026-12-30. Reemplaza el «lunes a sábado de 8 a 6». Fuente única en el código: `src/shared/contact/hours.ts`.
 
 ## Publicación
 
@@ -120,7 +120,6 @@ Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen
 - Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local. Link para pedirlas: https://g.page/r/CZJm2rdXwJmxEBM/review (enviado a don Mauricio el 2026-12-30).
 - Categorías de la ficha de Google: la principal sigue siendo «Contratista de materiales para pisos»; el 2026-12-30 se agregó «Fabricante de muebles» como secundaria, aprobada por Bryam. No cambiar la principal: los pisos traen la mayoría de las visitas.
 - Más fotos y datos de trabajos reales (medidas, cantón, plazo): pisos industriales de Coyol y zona franca, y mesas ya entregadas. Pedidas a don Mauricio el 2026-12-30.
-- Cuáles de las 96 solicitudes pasadas a don Mauricio desde el 9 de octubre se cerraron y en cuánto. Preguntado el 2026-12-30.
-- La madera del Escritorio Cascada. Preguntada dos veces el 2026-12-30; la ficha no la menciona hasta que conteste.
+- Ventas: don Mauricio contestó el 2026-12-30 que de las 96 solicitudes recuerda dos visitas pagadas que no contrataron y una venta probable (la Mesa Playa). Llegan contactos, no cierres: el freno que él ve es que la gente cree que la resina es barata. Va a hacer dos trabajos de muestra (banca de la piscina y frente de la casa) y mandar el proceso completo.
 - Un precio «desde» para mesas. Sin cifra, las búsquedas de precio se pierden contra quien sí la publica.
 - Instagram, Pinterest y Marketplace para muebles: la búsqueda de mesas de resina en Google es pequeña.

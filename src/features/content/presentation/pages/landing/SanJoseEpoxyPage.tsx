@@ -148,7 +148,7 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
           {
             question: "¿Dónde está ubicado el taller de SobrePoxi en San José?",
             answer:
-              "Nuestro taller está en el Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Atendemos de lunes a sábado de 8 a. m. a 6 p. m. Podés agendar una visita para ver muestras físicas de pisos y mesas de resina.",
+              "Nuestro taller está en el Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Atendemos por WhatsApp las 24 horas, todos los días, y las visitas al taller son con cita. Podés agendar la tuya para ver muestras físicas de pisos y mesas de resina.",
           },
         ]
       : [
@@ -170,7 +170,7 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
           {
             question: "Where is the SobrePoxi workshop located in San José?",
             answer:
-              "Our workshop is at Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. Open Monday to Saturday, 8 a.m. to 6 p.m. You can schedule a visit to see physical samples of floors and resin tables.",
+              "Our workshop is at Centro Comercial Velasuma, local 9, San Isidro de Vásquez de Coronado. We answer WhatsApp 24 hours a day, every day, and workshop visits are by appointment. You can schedule yours to see physical samples of floors and resin tables.",
           },
         ];
 
