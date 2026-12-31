@@ -36,12 +36,12 @@ export type tParams = Promise<{ locale: "es" | "en" }>;
 function getGalleryImages(focus: CityEpoxyConfig["galleryFocus"]) {
   const coastal = [
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/beige-gold-epoxy-floor/1.webp",
-      alt: "Piso epóxico beige gold para casa de playa resistente a salinidad",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/a-pedido/shell-reef-terrace-floor/v2/01-heroe.webp",
+      alt: "Terraza con piso de resina color arena, vetas turquesa y conchas",
     },
     {
       src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/black-sparkle-epoxy-floor/img2.webp",
-      alt: "Piso epólico negro sparkle metálico de alto rendimiento UV",
+      alt: "Dormitorio con piso epóxico negro brillante",
     },
     {
       src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog1.webp",
@@ -54,12 +54,12 @@ function getGalleryImages(focus: CityEpoxyConfig["galleryFocus"]) {
       alt: "Piso epóxico metálico efecto mármol de alto brillo residencial",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/beige-gold-epoxy-floor/1.webp",
-      alt: "Piso epóxico beige gold elegante para hogar",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp",
+      alt: "Sala con piso epóxico efecto mármol de alto brillo",
     },
     {
       src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/black-sparkle-epoxy-floor/img2.webp",
-      alt: "Piso epólico metálico sparkle para sala moderna",
+      alt: "Dormitorio moderno con piso epóxico negro brillante",
     },
   ];
   const commercial = [
@@ -68,26 +68,26 @@ function getGalleryImages(focus: CityEpoxyConfig["galleryFocus"]) {
       alt: "Piso epóxico comercial efecto mármol para alto tráfico",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/beige-gold-epoxy-floor/1.webp",
-      alt: "Piso epólico beige gold para local comercial premium",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog1.webp",
+      alt: "Piso epóxico negro con destellos para local comercial",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/black-sparkle-epoxy-floor/img2.webp",
-      alt: "Piso epóxico industrial antideslizante metálico",
+      src: "/epoxy/type-autonivelante.webp",
+      alt: "Piso epóxico autonivelante de color sólido para oficina o local",
     },
   ];
   const industrial = [
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/black-sparkle-epoxy-floor/img2.webp",
-      alt: "Piso epóxico industrial antideslizante para bodega",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/industrial-floor.webp",
+      alt: "Piso epóxico industrial gris en bodega con estanterías",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog3.webp",
-      alt: "Piso epóxico industrial de alto tráfico y fácil limpieza para nave",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/public/industrial.webp",
+      alt: "Piso epóxico industrial con carriles y zona de carga demarcados",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/beige-gold-epoxy-floor/1.webp",
-      alt: "Piso epóxico industrial tricapa para montacargas",
+      src: "/epoxy/type-industrial.webp",
+      alt: "Piso epóxico industrial oscuro de alto tránsito en nave",
     },
   ];
   return { coastal, residential, commercial, industrial }[focus];

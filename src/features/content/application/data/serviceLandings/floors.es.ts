@@ -233,7 +233,7 @@ export const premiumEs: LandingCopy = {
     heading: 'Dónde se instala un piso de este nivel',
     sub: 'Cuatro escenarios donde el piso es parte del diseño y no un fondo.',
     items: [
-      { name: 'Residencias de alta gama', text: 'Entradas, salas de doble altura y cuartos principales, con el mismo piso corriendo de un ambiente a otro.', image: IMG.blackGold, alt: 'Entrada de residencia con piso epóxico negro espejo y vetas doradas', href: '/product/black-mirror-epoxy-floor' },
+      { name: 'Residencias de alta gama', text: 'Entradas, salas de doble altura y cuartos principales, con el mismo piso corriendo de un ambiente a otro.', image: IMG.blackMirror, alt: 'Comedor de residencia con piso epóxico negro espejo', href: '/product/black-mirror-epoxy-floor' },
       { name: 'Hoteles y lobbies', text: 'Una superficie sin juntas que se limpia rápido entre un grupo de huéspedes y el siguiente.', image: IMG.livingMarble, alt: 'Área social con piso epóxico efecto mármol de alto brillo' },
       { name: 'Showrooms y tiendas', text: 'El reflejo multiplica la iluminación y el producto se vuelve protagonista.', image: IMG.sparkleHall, alt: 'Piso epóxico negro con destellos para showroom', href: '/product/black-sparkle-epoxy-floor' },
       { name: 'Restaurantes y bares', text: 'Un color de autor que los clientes recuerdan, con textura donde hay riesgo de agua.', image: IMG.magma, alt: 'Piso epóxico rojo magma para restaurante o bar', href: '/product/piso-epoxico-rojo-magma' },
@@ -322,10 +322,10 @@ export const industrialEs: LandingCopy = {
     heading: 'Soluciones por tipo de operación',
     sub: 'Lo que cambia de un piso a otro es el uso, no solo el color.',
     items: [
-      { name: 'Bodegas y centros de distribución', text: 'Superficie resistente a la abrasión de llantas, con carriles y zonas de carga demarcadas.', image: IMG.warehouse, alt: 'Piso epóxico industrial en bodega con estanterías y demarcación amarilla' },
+      { name: 'Bodegas y centros de distribución', text: 'Superficie resistente a la abrasión de llantas, con carriles y zonas de carga demarcadas.', image: IMG.distribution, alt: 'Piso epóxico industrial en bodega con carriles amarillos y zona de carga roja' },
       { name: 'Plantas de alimentos y cocinas', text: 'Sin juntas donde se acumulen residuos, lavable y con textura para trabajar en húmedo.', image: IMG.foodPlant, alt: 'Piso epóxico gris continuo con canal de desagüe de acero en planta de alimentos' },
-      { name: 'Talleres mecánicos', text: 'Resiste aceite y combustible. Los derrames quedan sobre el piso y no en la losa; los productos fuertes se limpian pronto.', image: IMG.industrial, alt: 'Piso epóxico industrial oscuro y brillante en una nave con estanterías' },
-      { name: 'Fábricas y manufactura', text: 'Refuerzo con cuarzo donde hay impacto de herramientas o maquinaria pesada.', image: IMG.distribution, alt: 'Nave industrial con piso epóxico de alto tránsito' },
+      { name: 'Talleres mecánicos', text: 'Resiste aceite y combustible. Los derrames quedan sobre el piso y no en la losa; los productos fuertes se limpian pronto.', image: IMG.sparkleGarage, alt: 'Garaje con piso epóxico negro continuo y brillante' },
+      { name: 'Fábricas y manufactura', text: 'Refuerzo con cuarzo donde hay impacto de herramientas o maquinaria pesada.', image: IMG.industrial, alt: 'Nave industrial con piso epóxico oscuro de alto tránsito' },
       { name: 'Oficinas, clínicas y tiendas', text: 'Color sólido autonivelante: imagen limpia y mantenimiento sencillo.', image: IMG.solid, alt: 'Piso epóxico autonivelante para oficinas y clínicas', href: '/guias/pisos-epoxicos-para-negocios' },
       { name: 'Gimnasios y parqueos', text: 'Escamas con textura antideslizante que disimulan el uso diario.', image: IMG.flakes, alt: 'Piso epóxico con escamas para parqueos y gimnasios' },
     ],

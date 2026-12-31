@@ -162,7 +162,7 @@ function HeroSection({ locale }: { locale: string }) {
               <div className="space-y-3">
                 <div className="relative aspect-[3/4] rounded-2xl overflow-hidden border border-white/5">
                   <Image
-                    src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/industrial-floor.webp"
+                    src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/public/industrial.webp"
                     alt="Industrial epoxy floor"
                     fill
                     className="object-cover"
@@ -195,7 +195,7 @@ function HeroSection({ locale }: { locale: string }) {
               <div className="space-y-3 pt-6">
                 <div className="relative aspect-square rounded-2xl overflow-hidden border border-white/5">
                   <Image
-                    src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp"
+                    src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/lujo1.webp"
                     alt="Luxury epoxy floor"
                     fill
                     className="object-cover"
@@ -233,12 +233,12 @@ function HeroSection({ locale }: { locale: string }) {
           <div className="relative lg:hidden -mx-4">
             <div className="grid grid-cols-3 gap-2 px-4">
               {[
-                { src: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/industrial-floor.webp', label: locale === 'es' ? 'Industrial' : 'Industrial' },
-                { src: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp', label: locale === 'es' ? 'Lujo' : 'Luxury' },
-                { src: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/muebles-banner.webp', label: locale === 'es' ? 'Muebles' : 'Furniture' },
+                { src: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/public/industrial.webp', label: locale === 'es' ? 'Industrial' : 'Industrial' },
+                { src: 'https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/lujo1.webp', label: locale === 'es' ? 'Lujo' : 'Luxury' },
+                { src: '/mesariomain.webp', label: locale === 'es' ? 'Muebles' : 'Furniture' },
               ].map((img, i) => (
                 <div key={i} className="relative aspect-[3/4] rounded-xl overflow-hidden border border-white/5">
-                  <Image src={img.src} alt={img.label} fill className="object-cover" sizes="33vw" priority={i === 0} unoptimized={img.src.startsWith('http')} />
+                  <Image src={img.src} alt={img.label} fill className="object-cover" sizes="33vw" priority={i === 0} />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                   <span className="absolute bottom-2 left-2 text-[10px] font-semibold text-amber-400 bg-black/40 backdrop-blur-sm px-2 py-0.5 rounded-full">{img.label}</span>
                 </div>

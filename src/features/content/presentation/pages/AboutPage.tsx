@@ -162,7 +162,7 @@ export default async function AboutPage({ params }: { params: ParamsPromise }) {
           <div className="bg-[#1a1a1a] rounded-lg overflow-hidden shadow-lg">
             <div className="h-48 overflow-hidden">
               <Image 
-                src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/blob-mirror/hero-7P2YkpjviaOMNuCSiZzgwWXpIRzcGc.webp" 
+                src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/muebles-banner.webp" 
                 alt={locale === "es" ? "Mesa de río en madera y resina" : "River table in wood and resin"}
                 width={400}
                 height={300}

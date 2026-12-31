@@ -72,7 +72,7 @@ export default async function EpoxyFloorsPage(
     { src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog1.webp", alt: locale === "es" ? "Piso epóxico efecto galaxia de alto brillo" : "High-gloss galaxy effect epoxy floor", featured: false },
     { src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog2.webp", alt: locale === "es" ? "Piso epóxico negro con destellos para interiores" : "Black sparkle epoxy floor for interiors", featured: false },
     { src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisob1.webp", alt: locale === "es" ? "Piso epóxico metálico efecto mármol blanco y oro" : "White and gold marble effect metallic epoxy floor", featured: false },
-    { src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog3.webp", alt: locale === "es" ? "Piso epóxico de alto tráfico en cochera residencial" : "Heavy-duty epoxy floor in residential garage", featured: false },
+    { src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/pisog3.webp", alt: locale === "es" ? "Baño con piso epóxico negro con destellos" : "Bathroom with a black sparkle epoxy floor", featured: false },
   ];
 
   /* ── Cluster hub ──
@@ -439,8 +439,8 @@ export default async function EpoxyFloorsPage(
           <div className="efx-reveal relative aspect-[4/3] overflow-hidden rounded-2xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/epoxy/type-metalico.webp"
-              alt={locale === "es" ? "Detalle de piso epóxico metálico negro y oro de alta calidad" : "High quality black and gold metallic epoxy floor detail"}
+              src="https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp"
+              alt={locale === "es" ? "Sala con piso epóxico efecto mármol, brillante y sin juntas" : "Living room with a glossy, seamless marble effect epoxy floor"}
               loading="lazy"
               decoding="async"
               className="absolute inset-0 h-full w-full object-cover"

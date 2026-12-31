@@ -108,6 +108,13 @@ Pedidos a Google el 2026-12-30 (Search Console, cuenta dueña de la propiedad):
 
 Build de producción local, 390 px, CPU 4×, red de 1,6 Mbps, sin caché: imagen principal visible entre 1,0 y 1,1 s en las páginas nuevas y 1,5 s en `/es/epoxy-floors`; CLS 0.
 
+## Fotos repetidas y rotas (2026-12-30, noche)
+
+- Bryam vio la misma foto dos veces seguidas en `/es/epoxy-floors`. Se cambió la primera por la sala con piso de mármol, y se quitó la misma repetición en la portada, industriales, premium y «Nosotros».
+- `beige-gold-epoxy-floor/1.webp` ya no existe en Supabase y salía rota en las cinco páginas por provincia: reemplazada.
+- Descripciones falsas corregidas: un baño figuraba como «cochera» y como «nave industrial»; un dormitorio, como «bodega».
+- Se deja a propósito: en `/es/resina-epoxica-para-pisos` los cuatro acabados salen en la calculadora y otra vez en su explicación, y en la portada dos pisos aparecen en servicios y en el carrusel de productos.
+
 ## Lo que Google no resuelve solo
 
 - Reseñas en la ficha de Google: hoy tiene una, de una estrella. Es lo que más pesa en el mapa local. Link para pedirlas: https://g.page/r/CZJm2rdXwJmxEBM/review (enviado a don Mauricio el 2026-12-30).

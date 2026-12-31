@@ -233,7 +233,7 @@ export const premiumEn: LandingCopy = {
     heading: 'Where a floor of this level goes',
     sub: 'Four settings where the floor is part of the design, not the background.',
     items: [
-      { name: 'High-end homes', text: 'Entrances, double-height living rooms and main bedrooms, with the same floor running from one space to the next.', image: IMG.blackGold, alt: 'Home entrance with a black mirror epoxy floor and gold veins', href: '/product/black-mirror-epoxy-floor' },
+      { name: 'High-end homes', text: 'Entrances, double-height living rooms and main bedrooms, with the same floor running from one space to the next.', image: IMG.blackMirror, alt: 'Home dining room with a black mirror epoxy floor', href: '/product/black-mirror-epoxy-floor' },
       { name: 'Hotels and lobbies', text: 'A joint-free surface that cleans quickly between one group of guests and the next.', image: IMG.livingMarble, alt: 'Social area with a high-gloss marble effect epoxy floor' },
       { name: 'Showrooms and stores', text: 'The reflection multiplies the lighting and the product becomes the focus.', image: IMG.sparkleHall, alt: 'Black sparkle epoxy floor for a showroom', href: '/product/black-sparkle-epoxy-floor' },
       { name: 'Restaurants and bars', text: 'A signature color customers remember, with texture where water is a risk.', image: IMG.magma, alt: 'Magma red epoxy floor for a restaurant or bar', href: '/product/piso-epoxico-rojo-magma' },
@@ -322,10 +322,10 @@ export const industrialEn: LandingCopy = {
     heading: 'Solutions by type of operation',
     sub: 'What changes from one floor to another is the use, not just the color.',
     items: [
-      { name: 'Warehouses and distribution centers', text: 'A surface that resists tire abrasion, with marked lanes and loading areas.', image: IMG.warehouse, alt: 'Industrial epoxy floor in a warehouse with shelving and yellow markings' },
+      { name: 'Warehouses and distribution centers', text: 'A surface that resists tire abrasion, with marked lanes and loading areas.', image: IMG.distribution, alt: 'Industrial epoxy floor in a warehouse with yellow lanes and a red loading area' },
       { name: 'Food plants and kitchens', text: 'No joints where residue builds up, washable and textured for wet work.', image: IMG.foodPlant, alt: 'Seamless gray epoxy floor with a steel drain channel in a food plant' },
-      { name: 'Auto repair shops', text: 'Resists oil and fuel. Spills stay on the floor and not in the slab; harsh products should be wiped up soon.', image: IMG.industrial, alt: 'Dark glossy industrial epoxy floor in a warehouse with racks' },
-      { name: 'Factories and manufacturing', text: 'Quartz reinforcement where tools or heavy machinery cause impact.', image: IMG.distribution, alt: 'Industrial building with a heavy traffic epoxy floor' },
+      { name: 'Auto repair shops', text: 'Resists oil and fuel. Spills stay on the floor and not in the slab; harsh products should be wiped up soon.', image: IMG.sparkleGarage, alt: 'Garage with a seamless glossy black epoxy floor' },
+      { name: 'Factories and manufacturing', text: 'Quartz reinforcement where tools or heavy machinery cause impact.', image: IMG.industrial, alt: 'Industrial building with a dark heavy traffic epoxy floor' },
       { name: 'Offices, clinics and stores', text: 'Self-leveling solid color: a clean look and simple maintenance.', image: IMG.solid, alt: 'Self-leveling epoxy floor for offices and clinics', href: '/guias/epoxy-floors-for-businesses' },
       { name: 'Gyms and parking areas', text: 'Non-slip textured flakes that hide daily wear.', image: IMG.flakes, alt: 'Flake epoxy floor for parking areas and gyms' },
     ],

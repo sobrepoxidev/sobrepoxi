@@ -187,8 +187,8 @@ export default async function SanJoseEpoxyPage({ params }: { params: tParams }) 
       alt: "Piso epóxico negro sparkle metálico en residencia del Valle Central",
     },
     {
-      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/beige-gold-epoxy-floor/1.webp",
-      alt: "Piso epóxico beige gold elegante para hogar en San José",
+      src: "https://jhrrachvacurxgotsvbf.supabase.co/storage/v1/object/public/products/web-v2/luxury-floor.webp",
+      alt: "Sala con piso epóxico efecto mármol blanco y dorado de alto brillo",
     },
   ];
 
